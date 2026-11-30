@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 14:44",
+ "updated": "2026-11-30 15:19",
  "repo": "dialog-inc/w3package_v2",
  "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
  "common": [
@@ -1532,20 +1532,18 @@
    "pr": {
     "num": 13948,
     "cf": "ok",
-    "st": "changes",
+    "st": "approved",
     "nc": 8,
     "add": 86,
     "del": 40,
     "fc": 6,
     "cr": "11-10 15:19",
     "rv": {
-     "ap": [],
-     "ch": [
+     "ap": [
       "kanayam"
      ],
-     "pd": [
-      "kanayam"
-     ]
+     "ch": [],
+     "pd": []
     },
     "up": "base"
    },
@@ -1553,13 +1551,11 @@
    "cop": 1,
    "unres": 0,
    "rvw": {
-    "ap": [],
-    "ch": [
+    "ap": [
      "kanayam"
     ],
-    "pd": [
-     "kanayam"
-    ]
+    "ch": [],
+    "pd": []
    },
    "title": "r20261102_scaffold の足場資産更新を base に取り込み"
   }
