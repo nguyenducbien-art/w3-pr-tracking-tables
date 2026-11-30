@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 11:00",
+ "updated": "2026-11-30 11:22",
  "repo": "dialog-inc/w3package_v2",
  "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
  "common": [
@@ -1533,9 +1533,9 @@
     "num": 13948,
     "cf": "ok",
     "st": "changes",
-    "nc": 7,
-    "add": 78,
-    "del": 37,
+    "nc": 8,
+    "add": 86,
+    "del": 40,
     "fc": 6,
     "cr": "11-10 15:19",
     "rv": {
