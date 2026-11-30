@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 11:22",
+ "updated": "2026-11-30 14:44",
  "repo": "dialog-inc/w3package_v2",
  "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
  "common": [
@@ -1543,7 +1543,9 @@
      "ch": [
       "kanayam"
      ],
-     "pd": []
+     "pd": [
+      "kanayam"
+     ]
     },
     "up": "base"
    },
@@ -1555,7 +1557,9 @@
     "ch": [
      "kanayam"
     ],
-    "pd": []
+    "pd": [
+     "kanayam"
+    ]
    },
    "title": "r20261102_scaffold の足場資産更新を base に取り込み"
   }
