@@ -1,8 +1,9 @@
 {
- "updated": "2026-12-01 11:40",
+ "updated": "2026-12-01 11:55",
  "repo": "dialog-inc/w3package_v2",
  "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
  "common": [
+  "2332",
   "2331",
   "2334",
   "2346",
@@ -14,6 +15,80 @@
  "invalidBase": [],
  "scaffoldBranch": "mimosa/frontend/develop/scaffold (r1102 + r1019 + r1005 + r0921 + r0907 + r0824 + r0810)",
  "main": [
+  {
+   "ticket": "2345",
+   "dev": "vophucson-2605",
+   "bien": false,
+   "sid": "",
+   "base": [
+    {
+     "num": 14341,
+     "cf": "ok",
+     "st": "open",
+     "nc": 1,
+     "add": 352,
+     "del": 0,
+     "fc": 6,
+     "cr": "12-01 11:49",
+     "rv": {
+      "ap": [],
+      "ch": [],
+      "pd": []
+     },
+     "br": null
+    }
+   ],
+   "r810": [],
+   "created": "12-01 11:49",
+   "drive": false,
+   "drvurl": "",
+   "cop": 0,
+   "unres": 0,
+   "rvw": {
+    "ap": [],
+    "ch": [],
+    "pd": []
+   },
+   "title": "統合ユニット用に、ユニットを指定した区分の取得と荷主を指定した品質区分の取得の API を追加する",
+   "cm": false
+  },
+  {
+   "ticket": "2332",
+   "dev": "khoa",
+   "bien": false,
+   "sid": "",
+   "base": [
+    {
+     "num": 14340,
+     "cf": "ok",
+     "st": "open",
+     "nc": 1,
+     "add": 213,
+     "del": 14,
+     "fc": 6,
+     "cr": "12-01 11:48",
+     "rv": {
+      "ap": [],
+      "ch": [],
+      "pd": []
+     },
+     "br": null
+    }
+   ],
+   "r810": [],
+   "created": "12-01 11:48",
+   "drive": false,
+   "drvurl": "",
+   "cop": 0,
+   "unres": 0,
+   "rvw": {
+    "ap": [],
+    "ch": [],
+    "pd": []
+   },
+   "title": "編集セクションの項目ラベルを入力欄と結び付ける",
+   "cm": true
+  },
   {
    "ticket": "2344",
    "dev": "vophucson-2605",
