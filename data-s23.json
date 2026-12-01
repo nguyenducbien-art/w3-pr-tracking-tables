@@ -1,8 +1,9 @@
 {
- "updated": "2026-12-01 17:14",
+ "updated": "2026-12-01 17:29",
  "repo": "dialog-inc/w3package_v2",
  "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
  "common": [
+  "2345",
   "2344",
   "2296",
   "2342",
@@ -16,6 +17,60 @@
  "invalidBase": [],
  "scaffoldBranch": "mimosa/frontend/develop/scaffold (r1130 + r1102 + r1019 + r1005 + r0921 + r0907 + r0824 + r0810)",
  "main": [
+  {
+   "ticket": "2345",
+   "dev": "bien",
+   "bien": true,
+   "sid": "",
+   "base": [
+    {
+     "num": 14373,
+     "cf": "ok",
+     "st": "open",
+     "nc": 1,
+     "add": 352,
+     "del": 0,
+     "fc": 6,
+     "cr": "12-01 17:28",
+     "rv": {
+      "ap": [],
+      "ch": [],
+      "pd": []
+     },
+     "br": null
+    }
+   ],
+   "r810": [
+    {
+     "num": 14372,
+     "cf": "ok",
+     "st": "open",
+     "nc": 2,
+     "add": 934,
+     "del": 14,
+     "fc": 18,
+     "cr": "12-01 17:26",
+     "rv": {
+      "ap": [],
+      "ch": [],
+      "pd": []
+     },
+     "br": "1130"
+    }
+   ],
+   "created": "12-01 17:26",
+   "drive": false,
+   "drvurl": "",
+   "cop": 0,
+   "unres": 0,
+   "rvw": {
+    "ap": [],
+    "ch": [],
+    "pd": []
+   },
+   "title": "入荷_検品登録・修正の統合ユニットで、不良内容区分・不良理由区分・品質区分の選択肢を明細のユニット・荷主ごとに出す",
+   "cm": true
+  },
   {
    "ticket": "2344",
    "dev": "bien",
@@ -380,8 +435,8 @@
    "base": [
     {
      "num": 14341,
-     "cf": "ok",
-     "st": "open",
+     "cf": "na",
+     "st": "closed",
      "nc": 1,
      "add": 352,
      "del": 0,
