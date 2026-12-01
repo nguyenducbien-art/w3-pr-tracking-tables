@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 10:23",
+ "updated": "2026-12-01 10:38",
  "repo": "dialog-inc/w3package_v2",
  "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
  "common": [
@@ -31,7 +31,9 @@
      "rv": {
       "ap": [],
       "ch": [],
-      "pd": []
+      "pd": [
+       "bien"
+      ]
      },
      "br": null
     }
@@ -45,7 +47,9 @@
    "rvw": {
     "ap": [],
     "ch": [],
-    "pd": []
+    "pd": [
+     "bien"
+    ]
    },
    "title": "共通 DataTable で列の見出しの寄せを指定できるようにする",
    "cm": true
