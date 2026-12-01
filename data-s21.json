@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 13:12",
+ "updated": "2026-12-01 16:00",
  "repo": "dialog-inc/w3package_v2",
  "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
  "common": [
@@ -15,6 +15,43 @@
  "invalidBase": [],
  "scaffoldBranch": "mimosa/frontend/develop/scaffold (r1102 + r1019 + r1005 + r0921 + r0907 + r0824 + r0810)",
  "main": [
+  {
+   "ticket": "2402",
+   "dev": "bien",
+   "bien": true,
+   "sid": "",
+   "base": [],
+   "r810": [
+    {
+     "num": 14358,
+     "cf": "ok",
+     "st": "merged",
+     "nc": 1,
+     "add": 35,
+     "del": 5,
+     "fc": 1,
+     "cr": "12-01 15:54",
+     "rv": {
+      "ap": [],
+      "ch": [],
+      "pd": []
+     },
+     "br": "1102"
+    }
+   ],
+   "created": "12-01 15:54",
+   "drive": false,
+   "drvurl": "",
+   "cop": 0,
+   "unres": 0,
+   "rvw": {
+    "ap": [],
+    "ch": [],
+    "pd": []
+   },
+   "title": "ユニット作成の選択肢 API のテストの前提データと期待値を直す",
+   "cm": false
+  },
   {
    "ticket": "2399",
    "dev": "bien",
