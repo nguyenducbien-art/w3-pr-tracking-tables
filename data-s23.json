@@ -1,8 +1,9 @@
 {
- "updated": "2026-12-01 16:35",
+ "updated": "2026-12-01 16:41",
  "repo": "dialog-inc/w3package_v2",
  "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
  "common": [
+  "2349",
   "2399",
   "2332",
   "2331",
@@ -12,6 +13,60 @@
  "invalidBase": [],
  "scaffoldBranch": "mimosa/frontend/develop/scaffold (r1130 + r1102 + r1019 + r1005 + r0921 + r0907 + r0824 + r0810)",
  "main": [
+  {
+   "ticket": "2349",
+   "dev": "bien",
+   "bien": true,
+   "sid": "",
+   "base": [
+    {
+     "num": 14363,
+     "cf": "ok",
+     "st": "open",
+     "nc": 2,
+     "add": 292,
+     "del": 0,
+     "fc": 4,
+     "cr": "12-01 16:38",
+     "rv": {
+      "ap": [],
+      "ch": [],
+      "pd": []
+     },
+     "br": null
+    }
+   ],
+   "r810": [
+    {
+     "num": 14364,
+     "cf": "ok",
+     "st": "open",
+     "nc": 2,
+     "add": 292,
+     "del": 0,
+     "fc": 4,
+     "cr": "12-01 16:38",
+     "rv": {
+      "ap": [],
+      "ch": [],
+      "pd": []
+     },
+     "br": "1130"
+    }
+   ],
+   "created": "12-01 16:38",
+   "drive": true,
+   "drvurl": "https://drive.google.com/file/d/1jDEEvVr5gWHpnGzS48AFRtt3lwzE6OcY/view",
+   "cop": 0,
+   "unres": 0,
+   "rvw": {
+    "ap": [],
+    "ch": [],
+    "pd": []
+   },
+   "title": "在庫の一覧 (/stocks・/mu/stocks) の並べ替えの最後に主キーを加える",
+   "cm": true
+  },
   {
    "ticket": "2402",
    "dev": "bien",
@@ -526,5 +581,36 @@
    "cm": true
   }
  ],
- "scaffold": []
+ "scaffold": [
+  {
+   "ticket": "—",
+   "dev": "bien",
+   "bien": true,
+   "pr": {
+    "num": 14365,
+    "cf": "ok",
+    "st": "open",
+    "nc": 1,
+    "add": 7,
+    "del": 2,
+    "fc": 1,
+    "cr": "12-01 16:39",
+    "rv": {
+     "ap": [],
+     "ch": [],
+     "pd": []
+    },
+    "up": "base"
+   },
+   "created": "12-01 16:39",
+   "cop": 0,
+   "unres": 0,
+   "rvw": {
+    "ap": [],
+    "ch": [],
+    "pd": []
+   },
+   "title": "r20261130_scaffold の足場資産更新を base に取り込み"
+  }
+ ]
 }
