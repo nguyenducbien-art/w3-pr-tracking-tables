@@ -1,8 +1,10 @@
 {
- "updated": "2026-12-01 16:41",
+ "updated": "2026-12-01 16:49",
  "repo": "dialog-inc/w3package_v2",
  "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
  "common": [
+  "2296",
+  "2342",
   "2349",
   "2399",
   "2332",
@@ -13,6 +15,101 @@
  "invalidBase": [],
  "scaffoldBranch": "mimosa/frontend/develop/scaffold (r1130 + r1102 + r1019 + r1005 + r0921 + r0907 + r0824 + r0810)",
  "main": [
+  {
+   "ticket": "2296",
+   "dev": "khoa",
+   "bien": false,
+   "sid": "",
+   "base": [
+    {
+     "num": 14368,
+     "cf": "ok",
+     "st": "open",
+     "nc": 1,
+     "add": 475,
+     "del": 0,
+     "fc": 7,
+     "cr": "12-01 16:43",
+     "rv": {
+      "ap": [],
+      "ch": [],
+      "pd": []
+     },
+     "br": null
+    }
+   ],
+   "r810": [],
+   "created": "12-01 16:43",
+   "drive": true,
+   "drvurl": "https://drive.google.com/file/d/1VQOtMEkXUrpbXuO0WjJb8RrUGZxrM8jr/view?usp=sharing",
+   "cop": 0,
+   "unres": 0,
+   "rvw": {
+    "ap": [],
+    "ch": [],
+    "pd": []
+   },
+   "title": "IF 機能の複製・一括実行で、現在のユニットに属さない ID を処理しない",
+   "cm": true
+  },
+  {
+   "ticket": "2342",
+   "dev": "khoa",
+   "bien": false,
+   "sid": "",
+   "base": [
+    {
+     "num": 14366,
+     "cf": "ok",
+     "st": "open",
+     "nc": 1,
+     "add": 480,
+     "del": 34,
+     "fc": 5,
+     "cr": "12-01 16:40",
+     "rv": {
+      "ap": [],
+      "ch": [],
+      "pd": [
+       "bien"
+      ]
+     },
+     "br": null
+    }
+   ],
+   "r810": [
+    {
+     "num": 14367,
+     "cf": "ok",
+     "st": "open",
+     "nc": 2,
+     "add": 500,
+     "del": 61,
+     "fc": 10,
+     "cr": "12-01 16:40",
+     "rv": {
+      "ap": [],
+      "ch": [],
+      "pd": []
+     },
+     "br": "1130"
+    }
+   ],
+   "created": "12-01 16:40",
+   "drive": true,
+   "drvurl": "https://drive.google.com/file/d/1QMUuq1RzAs7JOdPXjzYKJWJPZ8W68zSM/view?usp=sharing",
+   "cop": 0,
+   "unres": 0,
+   "rvw": {
+    "ap": [],
+    "ch": [],
+    "pd": [
+     "bien"
+    ]
+   },
+   "title": "問番未発行確認の一覧取得 API を都度取得（ServerSync）と全件選択に対応する",
+   "cm": true
+  },
   {
    "ticket": "2349",
    "dev": "bien",
@@ -344,60 +441,6 @@
     "pd": []
    },
    "title": "手動引当の統合ユニット用に、引当在庫の初期表示の設定取得と在庫複数選択の検索の API を追加する",
-   "cm": false
-  },
-  {
-   "ticket": "2349",
-   "dev": "vophucson-2605",
-   "bien": false,
-   "sid": "",
-   "base": [
-    {
-     "num": 14327,
-     "cf": "ok",
-     "st": "open",
-     "nc": 2,
-     "add": 292,
-     "del": 0,
-     "fc": 4,
-     "cr": "12-01 10:44",
-     "rv": {
-      "ap": [],
-      "ch": [],
-      "pd": []
-     },
-     "br": null
-    }
-   ],
-   "r810": [
-    {
-     "num": 14328,
-     "cf": "ok",
-     "st": "open",
-     "nc": 2,
-     "add": 292,
-     "del": 0,
-     "fc": 4,
-     "cr": "12-01 10:57",
-     "rv": {
-      "ap": [],
-      "ch": [],
-      "pd": []
-     },
-     "br": "1130"
-    }
-   ],
-   "created": "12-01 10:44",
-   "drive": true,
-   "drvurl": "https://drive.google.com/file/d/1jDEEvVr5gWHpnGzS48AFRtt3lwzE6OcY/view",
-   "cop": 0,
-   "unres": 0,
-   "rvw": {
-    "ap": [],
-    "ch": [],
-    "pd": []
-   },
-   "title": "在庫の一覧 (/stocks・/mu/stocks) の並べ替えの最後に主キーを加える",
    "cm": false
   },
   {
