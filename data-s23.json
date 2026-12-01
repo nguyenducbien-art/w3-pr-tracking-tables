@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 17:29",
+ "updated": "2026-12-01 18:46",
  "repo": "dialog-inc/w3package_v2",
  "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
  "common": [
@@ -59,8 +59,8 @@
     }
    ],
    "created": "12-01 17:26",
-   "drive": false,
-   "drvurl": "",
+   "drive": true,
+   "drvurl": "https://drive.google.com/file/d/12LQO4qeXzuuXG1RcjC-l2SyE0z6PHNj6/view",
    "cop": 0,
    "unres": 0,
    "rvw": {
@@ -426,43 +426,6 @@
    },
    "title": "一覧のセルを行ごとの条件で色付けできる cellStyleResolver を追加",
    "cm": true
-  },
-  {
-   "ticket": "2345",
-   "dev": "vophucson-2605",
-   "bien": false,
-   "sid": "",
-   "base": [
-    {
-     "num": 14341,
-     "cf": "na",
-     "st": "closed",
-     "nc": 1,
-     "add": 352,
-     "del": 0,
-     "fc": 6,
-     "cr": "12-01 11:49",
-     "rv": {
-      "ap": [],
-      "ch": [],
-      "pd": []
-     },
-     "br": null
-    }
-   ],
-   "r810": [],
-   "created": "12-01 11:49",
-   "drive": false,
-   "drvurl": "",
-   "cop": 0,
-   "unres": 0,
-   "rvw": {
-    "ap": [],
-    "ch": [],
-    "pd": []
-   },
-   "title": "統合ユニット用に、ユニットを指定した区分の取得と荷主を指定した品質区分の取得の API を追加する",
-   "cm": false
   },
   {
    "ticket": "2332",
