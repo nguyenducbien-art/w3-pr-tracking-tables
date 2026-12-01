@@ -1,8 +1,9 @@
 {
- "updated": "2026-12-01 10:38",
+ "updated": "2026-12-01 10:46",
  "repo": "dialog-inc/w3package_v2",
  "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
  "common": [
+  "2331",
   "2334",
   "2346",
   "2244",
@@ -14,6 +15,80 @@
  "scaffoldBranch": "mimosa/frontend/develop/scaffold (r1102 + r1019 + r1005 + r0921 + r0907 + r0824 + r0810)",
  "main": [
   {
+   "ticket": "2349",
+   "dev": "vophucson-2605",
+   "bien": false,
+   "sid": "",
+   "base": [
+    {
+     "num": 14327,
+     "cf": "ok",
+     "st": "open",
+     "nc": 1,
+     "add": 292,
+     "del": 0,
+     "fc": 4,
+     "cr": "12-01 10:44",
+     "rv": {
+      "ap": [],
+      "ch": [],
+      "pd": []
+     },
+     "br": null
+    }
+   ],
+   "r810": [],
+   "created": "12-01 10:44",
+   "drive": false,
+   "drvurl": "",
+   "cop": 0,
+   "unres": 0,
+   "rvw": {
+    "ap": [],
+    "ch": [],
+    "pd": []
+   },
+   "title": "在庫の一覧 (/stocks・/mu/stocks) の並べ替えの最後に主キーを加える",
+   "cm": false
+  },
+  {
+   "ticket": "2331",
+   "dev": "khoa",
+   "bien": false,
+   "sid": "",
+   "base": [
+    {
+     "num": 14326,
+     "cf": "ok",
+     "st": "open",
+     "nc": 1,
+     "add": 115,
+     "del": 5,
+     "fc": 5,
+     "cr": "12-01 10:40",
+     "rv": {
+      "ap": [],
+      "ch": [],
+      "pd": []
+     },
+     "br": null
+    }
+   ],
+   "r810": [],
+   "created": "12-01 10:40",
+   "drive": true,
+   "drvurl": "https://drive.google.com/file/d/1tuBAEwqP_1hAyw8yFllUUunhLG_TQNYq/view?usp=sharing",
+   "cop": 0,
+   "unres": 0,
+   "rvw": {
+    "ap": [],
+    "ch": [],
+    "pd": []
+   },
+   "title": "列設定・区分の選択肢の取得を中断シグナルで止められるようにする",
+   "cm": true
+  },
+  {
    "ticket": "2334",
    "dev": "khoa",
    "bien": false,
@@ -21,12 +96,12 @@
    "base": [
     {
      "num": 14324,
-     "cf": "bad",
+     "cf": "ok",
      "st": "open",
-     "nc": 5,
-     "add": 168,
+     "nc": 7,
+     "add": 162,
      "del": 4,
-     "fc": 5,
+     "fc": 4,
      "cr": "12-01 10:18",
      "rv": {
       "ap": [],
