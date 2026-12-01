@@ -20,6 +20,7 @@ def keep(p, sprint, in_window):
     return forced == sprint if forced is not None else in_window
 
 
+# Sprint 22 dùng lại nhánh r20261102 → gộp vào cửa sổ 21 (page s21 = "Sprint 21+22"), không có số 22.
 # ---- Tự động: PR mới của ticket sprint cũ → về page của sprint ĐẦU TIÊN ticket xuất hiện (user yêu cầu 05/10) ----
 # "Sprint gốc" của ticket = sprint nhỏ nhất mà ticket có PR (không CLOSED) theo đúng luật vào page đó:
 #   - Sprint 15+16: phải có PR nhắm r20260810 trong khoảng ngày (page s15 chỉ nhận ticket có PR r810)
@@ -27,8 +28,8 @@ def keep(p, sprint, in_window):
 # PR xếp tay (PR_SPRINT) vẫn ưu tiên cao nhất và cũng được tính là bằng chứng cho sprint được xếp.
 # Ticket chỉ có PR trước Sprint 15 (Sprint 14 trở về trước, page dựng theo nhánh r) → không có sprint gốc
 # ở đây → PR mới của nó vẫn theo luật ngày.
-WINDOWS = ((15, "2026-08-01", "2026-09-06"), (17, "2026-09-07", "2026-09-20"), (18, "2026-09-21", "2026-10-04"), (19, "2026-10-05", "2026-10-18"), (20, "2026-10-19", "2026-11-01"), (21, "2026-11-02", "9999-12-31"))
-HOME_BRANCHES = ("r20260810", "r20260921", "r20261005", "r20261019", "r20261102", "base")
+WINDOWS = ((15, "2026-08-01", "2026-09-06"), (17, "2026-09-07", "2026-09-20"), (18, "2026-09-21", "2026-10-04"), (19, "2026-10-05", "2026-10-18"), (20, "2026-10-19", "2026-11-01"), (21, "2026-11-02", "2026-11-29"), (23, "2026-11-30", "9999-12-31"))
+HOME_BRANCHES = ("r20260810", "r20260921", "r20261005", "r20261019", "r20261102", "r20261130", "base")
 
 
 def sprint_of_date(d):

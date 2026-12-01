@@ -13,7 +13,8 @@ SPRINTS = [
     {"label": "Sprint 18", "href": "s18.html", "data": "data-s18.json", "rlabel": "→r0810/0921"},
     {"label": "Sprint 19", "href": "s19.html", "data": "data-s19.json", "rlabel": "→r0810/0921/1005"},
     {"label": "Sprint 20", "href": "s20.html", "data": "data-s20.json", "rlabel": "→r0810/1005/1019"},
-    {"label": "Sprint 21", "href": "s21.html", "data": "data-s21.json", "rlabel": "→r0810/1019/1102"},
+    {"label": "Sprint 21+22", "href": "s21.html", "data": "data-s21.json", "rlabel": "→r0810/1019/1102/1130"},   # Sprint 22 dùng lại nhánh r20261102
+    {"label": "Sprint 23", "href": "s23.html", "data": "data-s23.json", "rlabel": "→r1102/1130"},
 ]
 
 def _ver():
