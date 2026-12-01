@@ -1,8 +1,9 @@
 {
- "updated": "2026-12-01 10:17",
+ "updated": "2026-12-01 10:23",
  "repo": "dialog-inc/w3package_v2",
  "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
  "common": [
+  "2334",
   "2346",
   "2244",
   "2328",
@@ -12,6 +13,43 @@
  "invalidBase": [],
  "scaffoldBranch": "mimosa/frontend/develop/scaffold (r1102 + r1019 + r1005 + r0921 + r0907 + r0824 + r0810)",
  "main": [
+  {
+   "ticket": "2334",
+   "dev": "khoa",
+   "bien": false,
+   "sid": "",
+   "base": [
+    {
+     "num": 14324,
+     "cf": "bad",
+     "st": "open",
+     "nc": 5,
+     "add": 168,
+     "del": 4,
+     "fc": 5,
+     "cr": "12-01 10:18",
+     "rv": {
+      "ap": [],
+      "ch": [],
+      "pd": []
+     },
+     "br": null
+    }
+   ],
+   "r810": [],
+   "created": "12-01 10:18",
+   "drive": true,
+   "drvurl": "https://drive.google.com/file/d/1KyDFOubfY5M0I6gqssqZLRggIAYnWJ69/view",
+   "cop": 0,
+   "unres": 0,
+   "rvw": {
+    "ap": [],
+    "ch": [],
+    "pd": []
+   },
+   "title": "共通 DataTable で列の見出しの寄せを指定できるようにする",
+   "cm": true
+  },
   {
    "ticket": "2346",
    "dev": "khoa",
@@ -30,7 +68,9 @@
      "rv": {
       "ap": [],
       "ch": [],
-      "pd": []
+      "pd": [
+       "bien"
+      ]
      },
      "br": null
     }
@@ -44,7 +84,9 @@
    "rvw": {
     "ap": [],
     "ch": [],
-    "pd": []
+    "pd": [
+     "bien"
+    ]
    },
    "title": "タブの件数バッジを画面の操作後に取り直せるようにする",
    "cm": true
