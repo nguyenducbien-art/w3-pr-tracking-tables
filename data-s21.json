@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 12:50",
+ "updated": "2026-12-01 12:56",
  "repo": "dialog-inc/w3package_v2",
  "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
  "common": [
@@ -8,7 +8,6 @@
   "2331",
   "2334",
   "2346",
-  "2244",
   "2328",
   "2327",
   "2324"
@@ -108,21 +107,25 @@
      "rv": {
       "ap": [],
       "ch": [],
-      "pd": []
+      "pd": [
+       "bien"
+      ]
      },
      "br": null
     }
    ],
    "r810": [],
    "created": "12-01 11:48",
-   "drive": false,
-   "drvurl": "",
+   "drive": true,
+   "drvurl": "https://drive.google.com/file/d/1yGIOsI4x9NvDL-IlyqNuXM6bNT2jzUol/view?usp=sharing",
    "cop": 0,
    "unres": 0,
    "rvw": {
     "ap": [],
     "ch": [],
-    "pd": []
+    "pd": [
+     "bien"
+    ]
    },
    "title": "編集セクションの項目ラベルを入力欄と結び付ける",
    "cm": true
@@ -487,62 +490,6 @@
    },
    "title": "ANGULAR_REPLACE-2244 W3アップデート取り込み_在庫_明細 (screen_id=247)_実装&単体テスト",
    "cm": false
-  },
-  {
-   "ticket": "2244",
-   "dev": "khoa",
-   "bien": false,
-   "sid": "",
-   "base": [
-    {
-     "num": 14107,
-     "cf": "na",
-     "st": "closed",
-     "nc": 2,
-     "add": 366,
-     "del": 12,
-     "fc": 7,
-     "cr": "11-17 11:08",
-     "rv": {
-      "ap": [],
-      "ch": [],
-      "pd": []
-     },
-     "br": null
-    }
-   ],
-   "r810": [
-    {
-     "num": 14084,
-     "cf": "ok",
-     "st": "open",
-     "nc": 2,
-     "add": 366,
-     "del": 12,
-     "fc": 7,
-     "cr": "11-16 14:43",
-     "rv": {
-      "ap": [],
-      "ch": [],
-      "pd": [
-       "bien"
-      ]
-     },
-     "br": "1102"
-    }
-   ],
-   "created": "11-16 14:43",
-   "drive": true,
-   "drvurl": "https://drive.google.com/file/d/14Hyzht-eUmqlRIhYTQNfMifQcTJ2Ah5z/view",
-   "cop": 0,
-   "unres": 0,
-   "rvw": {
-    "ap": [],
-    "ch": [],
-    "pd": []
-   },
-   "title": "一覧のセルを行ごとの条件で色付けできる cellStyleResolver を追加",
-   "cm": true
   },
   {
    "ticket": "2259",
