@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 11:17",
+ "updated": "2026-12-01 11:34",
  "repo": "dialog-inc/w3package_v2",
  "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
  "common": [
@@ -14,6 +14,43 @@
  "invalidBase": [],
  "scaffoldBranch": "mimosa/frontend/develop/scaffold (r1102 + r1019 + r1005 + r0921 + r0907 + r0824 + r0810)",
  "main": [
+  {
+   "ticket": "2344",
+   "dev": "vophucson-2605",
+   "bien": false,
+   "sid": "",
+   "base": [
+    {
+     "num": 14333,
+     "cf": "ok",
+     "st": "open",
+     "nc": 1,
+     "add": 536,
+     "del": 1,
+     "fc": 8,
+     "cr": "12-01 11:29",
+     "rv": {
+      "ap": [],
+      "ch": [],
+      "pd": []
+     },
+     "br": null
+    }
+   ],
+   "r810": [],
+   "created": "12-01 11:29",
+   "drive": false,
+   "drvurl": "",
+   "cop": 0,
+   "unres": 0,
+   "rvw": {
+    "ap": [],
+    "ch": [],
+    "pd": []
+   },
+   "title": "手動引当の統合ユニット用に、引当在庫の初期表示の設定取得と在庫複数選択の検索の API を追加する",
+   "cm": false
+  },
   {
    "ticket": "2349",
    "dev": "vophucson-2605",
