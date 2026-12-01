@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 10:55",
+ "updated": "2026-12-01 11:02",
  "repo": "dialog-inc/w3package_v2",
  "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
  "common": [
@@ -69,7 +69,9 @@
      "rv": {
       "ap": [],
       "ch": [],
-      "pd": []
+      "pd": [
+       "bien"
+      ]
      },
      "br": null
     }
@@ -83,7 +85,9 @@
    "rvw": {
     "ap": [],
     "ch": [],
-    "pd": []
+    "pd": [
+     "bien"
+    ]
    },
    "title": "列設定・区分の選択肢の取得を中断シグナルで止められるようにする",
    "cm": true
