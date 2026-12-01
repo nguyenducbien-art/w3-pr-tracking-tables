@@ -1,8 +1,9 @@
 {
- "updated": "2026-12-01 16:49",
+ "updated": "2026-12-01 17:02",
  "repo": "dialog-inc/w3package_v2",
  "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
  "common": [
+  "2344",
   "2296",
   "2342",
   "2349",
@@ -16,6 +17,60 @@
  "scaffoldBranch": "mimosa/frontend/develop/scaffold (r1130 + r1102 + r1019 + r1005 + r0921 + r0907 + r0824 + r0810)",
  "main": [
   {
+   "ticket": "2344",
+   "dev": "bien",
+   "bien": true,
+   "sid": "",
+   "base": [
+    {
+     "num": 14369,
+     "cf": "ok",
+     "st": "open",
+     "nc": 1,
+     "add": 536,
+     "del": 1,
+     "fc": 8,
+     "cr": "12-01 16:55",
+     "rv": {
+      "ap": [],
+      "ch": [],
+      "pd": []
+     },
+     "br": null
+    }
+   ],
+   "r810": [
+    {
+     "num": 14370,
+     "cf": "ok",
+     "st": "open",
+     "nc": 2,
+     "add": 582,
+     "del": 16,
+     "fc": 14,
+     "cr": "12-01 16:56",
+     "rv": {
+      "ap": [],
+      "ch": [],
+      "pd": []
+     },
+     "br": "1130"
+    }
+   ],
+   "created": "12-01 16:55",
+   "drive": true,
+   "drvurl": "https://drive.google.com/file/d/1iF9ocghdaxXfy5s4gSKrYZrujr6egQEw/view",
+   "cop": 0,
+   "unres": 0,
+   "rvw": {
+    "ap": [],
+    "ch": [],
+    "pd": []
+   },
+   "title": "手動引当の統合ユニット用に、引当在庫の初期表示の設定取得と在庫複数選択の検索の API を追加する",
+   "cm": true
+  },
+  {
    "ticket": "2296",
    "dev": "khoa",
    "bien": false,
@@ -25,15 +80,17 @@
      "num": 14368,
      "cf": "ok",
      "st": "open",
-     "nc": 1,
-     "add": 475,
+     "nc": 2,
+     "add": 623,
      "del": 0,
-     "fc": 7,
+     "fc": 9,
      "cr": "12-01 16:43",
      "rv": {
       "ap": [],
       "ch": [],
-      "pd": []
+      "pd": [
+       "bien"
+      ]
      },
      "br": null
     }
@@ -41,13 +98,15 @@
    "r810": [],
    "created": "12-01 16:43",
    "drive": true,
-   "drvurl": "https://drive.google.com/file/d/1VQOtMEkXUrpbXuO0WjJb8RrUGZxrM8jr/view?usp=sharing",
-   "cop": 0,
+   "drvurl": "https://drive.google.com/file/d/16gzA31FXH94AgFNH6zgklnwT4v4C7FE6/view?usp=sharing",
+   "cop": 1,
    "unres": 0,
    "rvw": {
     "ap": [],
     "ch": [],
-    "pd": []
+    "pd": [
+     "bien"
+    ]
    },
    "title": "IF 機能の複製・一括実行で、現在のユニットに属さない ID を処理しない",
    "cm": true
@@ -97,7 +156,7 @@
    ],
    "created": "12-01 16:40",
    "drive": true,
-   "drvurl": "https://drive.google.com/file/d/1QMUuq1RzAs7JOdPXjzYKJWJPZ8W68zSM/view?usp=sharing",
+   "drvurl": "https://drive.google.com/file/d/1JawCYxoUtFfqd5tXlY3F3q1izezpYZt-/view?usp=sharing",
    "cop": 0,
    "unres": 0,
    "rvw": {
@@ -388,60 +447,6 @@
    },
    "title": "編集セクションの項目ラベルを入力欄と結び付ける",
    "cm": true
-  },
-  {
-   "ticket": "2344",
-   "dev": "vophucson-2605",
-   "bien": false,
-   "sid": "",
-   "base": [
-    {
-     "num": 14333,
-     "cf": "ok",
-     "st": "open",
-     "nc": 1,
-     "add": 536,
-     "del": 1,
-     "fc": 8,
-     "cr": "12-01 11:29",
-     "rv": {
-      "ap": [],
-      "ch": [],
-      "pd": []
-     },
-     "br": null
-    }
-   ],
-   "r810": [
-    {
-     "num": 14338,
-     "cf": "ok",
-     "st": "open",
-     "nc": 2,
-     "add": 582,
-     "del": 16,
-     "fc": 14,
-     "cr": "12-01 11:37",
-     "rv": {
-      "ap": [],
-      "ch": [],
-      "pd": []
-     },
-     "br": "1130"
-    }
-   ],
-   "created": "12-01 11:29",
-   "drive": true,
-   "drvurl": "https://drive.google.com/file/d/1iF9ocghdaxXfy5s4gSKrYZrujr6egQEw/view",
-   "cop": 0,
-   "unres": 0,
-   "rvw": {
-    "ap": [],
-    "ch": [],
-    "pd": []
-   },
-   "title": "手動引当の統合ユニット用に、引当在庫の初期表示の設定取得と在庫複数選択の検索の API を追加する",
-   "cm": false
   },
   {
    "ticket": "2331",
