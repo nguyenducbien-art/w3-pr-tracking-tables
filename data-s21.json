@@ -1,8 +1,9 @@
 {
- "updated": "2026-12-01 09:45",
+ "updated": "2026-12-01 10:17",
  "repo": "dialog-inc/w3package_v2",
  "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
  "common": [
+  "2346",
   "2244",
   "2328",
   "2327",
@@ -11,6 +12,43 @@
  "invalidBase": [],
  "scaffoldBranch": "mimosa/frontend/develop/scaffold (r1102 + r1019 + r1005 + r0921 + r0907 + r0824 + r0810)",
  "main": [
+  {
+   "ticket": "2346",
+   "dev": "khoa",
+   "bien": false,
+   "sid": "",
+   "base": [
+    {
+     "num": 14323,
+     "cf": "ok",
+     "st": "open",
+     "nc": 1,
+     "add": 315,
+     "del": 9,
+     "fc": 4,
+     "cr": "12-01 10:08",
+     "rv": {
+      "ap": [],
+      "ch": [],
+      "pd": []
+     },
+     "br": null
+    }
+   ],
+   "r810": [],
+   "created": "12-01 10:08",
+   "drive": true,
+   "drvurl": "https://drive.google.com/file/d/1U0Utet82dDOFgNbxt2HaMjOYJyYHi7b6/view?usp=sharing",
+   "cop": 0,
+   "unres": 0,
+   "rvw": {
+    "ap": [],
+    "ch": [],
+    "pd": []
+   },
+   "title": "タブの件数バッジを画面の操作後に取り直せるようにする",
+   "cm": true
+  },
   {
    "ticket": "2211",
    "dev": "khoa",
