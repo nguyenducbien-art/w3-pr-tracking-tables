@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 11:12",
+ "updated": "2026-12-02 12:22",
  "repo": "dialog-inc/w3package_v2",
  "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
  "common": [
@@ -35,7 +35,9 @@
      "rv": {
       "ap": [],
       "ch": [],
-      "pd": []
+      "pd": [
+       "khoa"
+      ]
      },
      "br": null
     }
@@ -66,7 +68,9 @@
    "rvw": {
     "ap": [],
     "ch": [],
-    "pd": []
+    "pd": [
+     "khoa"
+    ]
    },
    "title": "入荷_検品登録・修正の統合ユニットで、不良内容区分・不良理由区分・品質区分の選択肢を明細のユニット・荷主ごとに出す",
    "cm": true
@@ -89,7 +93,9 @@
      "rv": {
       "ap": [],
       "ch": [],
-      "pd": []
+      "pd": [
+       "khoa"
+      ]
      },
      "br": null
     }
@@ -120,7 +126,9 @@
    "rvw": {
     "ap": [],
     "ch": [],
-    "pd": []
+    "pd": [
+     "khoa"
+    ]
    },
    "title": "手動引当の統合ユニット用に、引当在庫の初期表示の設定取得と在庫複数選択の検索の API を追加する",
    "cm": true
@@ -263,7 +271,9 @@
      "rv": {
       "ap": [],
       "ch": [],
-      "pd": []
+      "pd": [
+       "khoa"
+      ]
      },
      "br": null
     }
@@ -294,7 +304,9 @@
    "rvw": {
     "ap": [],
     "ch": [],
-    "pd": []
+    "pd": [
+     "khoa"
+    ]
    },
    "title": "在庫の一覧 (/stocks・/mu/stocks) の並べ替えの最後に主キーを加える",
    "cm": true
