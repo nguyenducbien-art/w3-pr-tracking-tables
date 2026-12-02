@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 12:50",
+ "updated": "2026-12-02 12:57",
  "repo": "dialog-inc/w3package_v2",
  "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
  "common": [
@@ -458,7 +458,9 @@
      "rv": {
       "ap": [],
       "ch": [],
-      "pd": []
+      "pd": [
+       "khoa"
+      ]
      },
      "br": null
     }
@@ -489,7 +491,9 @@
    "rvw": {
     "ap": [],
     "ch": [],
-    "pd": []
+    "pd": [
+     "khoa"
+    ]
    },
    "title": "一覧のセルを行ごとの条件で色付けできる cellStyleResolver を追加",
    "cm": true
