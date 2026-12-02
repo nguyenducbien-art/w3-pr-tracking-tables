@@ -1,8 +1,9 @@
 {
- "updated": "2026-12-02 12:22",
+ "updated": "2026-12-02 12:40",
  "repo": "dialog-inc/w3package_v2",
  "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
  "common": [
+  "2343",
   "2345",
   "2344",
   "2296",
@@ -17,6 +18,60 @@
  "invalidBase": [],
  "scaffoldBranch": "mimosa/frontend/develop/scaffold (r1130 + r1102 + r1019 + r1005 + r0921 + r0907 + r0824 + r0810)",
  "main": [
+  {
+   "ticket": "2343",
+   "dev": "bien",
+   "bien": true,
+   "sid": "",
+   "base": [
+    {
+     "num": 14383,
+     "cf": "ok",
+     "st": "open",
+     "nc": 1,
+     "add": 502,
+     "del": 816,
+     "fc": 23,
+     "cr": "12-02 12:37",
+     "rv": {
+      "ap": [],
+      "ch": [],
+      "pd": []
+     },
+     "br": null
+    }
+   ],
+   "r810": [
+    {
+     "num": 14384,
+     "cf": "ok",
+     "st": "open",
+     "nc": 1,
+     "add": 502,
+     "del": 816,
+     "fc": 23,
+     "cr": "12-02 12:37",
+     "rv": {
+      "ap": [],
+      "ch": [],
+      "pd": []
+     },
+     "br": "1130"
+    }
+   ],
+   "created": "12-02 12:37",
+   "drive": false,
+   "drvurl": "",
+   "cop": 0,
+   "unres": 0,
+   "rvw": {
+    "ap": [],
+    "ch": [],
+    "pd": []
+   },
+   "title": "項目表示設定 3 画面のトグルスイッチとドラッグ＆ドロップ補助処理を共通化し、Shift の行選択を AngularJS に合わせる",
+   "cm": true
+  },
   {
    "ticket": "2345",
    "dev": "bien",
