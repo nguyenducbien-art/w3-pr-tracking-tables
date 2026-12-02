@@ -1,8 +1,9 @@
 {
- "updated": "2026-12-02 13:04",
+ "updated": "2026-12-02 13:15",
  "repo": "dialog-inc/w3package_v2",
  "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
  "common": [
+  "2347",
   "2333",
   "2343",
   "2345",
@@ -19,6 +20,43 @@
  "invalidBase": [],
  "scaffoldBranch": "mimosa/frontend/develop/scaffold (r1130 + r1102 + r1019 + r1005 + r0921 + r0907 + r0824 + r0810)",
  "main": [
+  {
+   "ticket": "2347",
+   "dev": "khoa",
+   "bien": false,
+   "sid": "",
+   "base": [
+    {
+     "num": 14387,
+     "cf": "ok",
+     "st": "open",
+     "nc": 1,
+     "add": 375,
+     "del": 17,
+     "fc": 11,
+     "cr": "12-02 13:05",
+     "rv": {
+      "ap": [],
+      "ch": [],
+      "pd": []
+     },
+     "br": null
+    }
+   ],
+   "r810": [],
+   "created": "12-02 13:05",
+   "drive": true,
+   "drvurl": "https://drive.google.com/file/d/1kIU4TwcX2cbQ3wWwo-g7z3TNNQ6jiRX2/view?usp=sharing",
+   "cop": 0,
+   "unres": 0,
+   "rvw": {
+    "ap": [],
+    "ch": [],
+    "pd": []
+   },
+   "title": "共通ダイアログを閉じたときのフォーカスの移動先を画面から指定できるようにする",
+   "cm": true
+  },
   {
    "ticket": "2333",
    "dev": "khoa",
@@ -47,7 +85,7 @@
    "r810": [],
    "created": "12-02 12:58",
    "drive": true,
-   "drvurl": "https://drive.google.com/file/d/1XtAIbG9kNpVluo4Age4LDfs0ZiJhMVt9/view?usp=sharing",
+   "drvurl": "https://drive.google.com/file/d/1nEdVd2DZfo4sPW2kTJHp-BTkyLI-GjcA/view?usp=sharing",
    "cop": 0,
    "unres": 0,
    "rvw": {
