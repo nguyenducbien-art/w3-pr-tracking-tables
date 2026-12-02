@@ -1,8 +1,9 @@
 {
- "updated": "2026-12-02 12:57",
+ "updated": "2026-12-02 13:04",
  "repo": "dialog-inc/w3package_v2",
  "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
  "common": [
+  "2333",
   "2343",
   "2345",
   "2344",
@@ -19,6 +20,47 @@
  "scaffoldBranch": "mimosa/frontend/develop/scaffold (r1130 + r1102 + r1019 + r1005 + r0921 + r0907 + r0824 + r0810)",
  "main": [
   {
+   "ticket": "2333",
+   "dev": "khoa",
+   "bien": false,
+   "sid": "",
+   "base": [
+    {
+     "num": 14386,
+     "cf": "ok",
+     "st": "open",
+     "nc": 1,
+     "add": 567,
+     "del": 6,
+     "fc": 7,
+     "cr": "12-02 12:58",
+     "rv": {
+      "ap": [],
+      "ch": [],
+      "pd": [
+       "bien"
+      ]
+     },
+     "br": null
+    }
+   ],
+   "r810": [],
+   "created": "12-02 12:58",
+   "drive": true,
+   "drvurl": "https://drive.google.com/file/d/1XtAIbG9kNpVluo4Age4LDfs0ZiJhMVt9/view?usp=sharing",
+   "cop": 0,
+   "unres": 0,
+   "rvw": {
+    "ap": [],
+    "ch": [],
+    "pd": [
+     "bien"
+    ]
+   },
+   "title": "編集画面の登録の直前に日付欄をまとめて検証できるようにする",
+   "cm": true
+  },
+  {
    "ticket": "2343",
    "dev": "bien",
    "bien": true,
@@ -28,8 +70,8 @@
      "num": 14383,
      "cf": "ok",
      "st": "open",
-     "nc": 2,
-     "add": 413,
+     "nc": 3,
+     "add": 402,
      "del": 763,
      "fc": 23,
      "cr": "12-02 12:37",
@@ -46,8 +88,8 @@
      "num": 14384,
      "cf": "ok",
      "st": "open",
-     "nc": 2,
-     "add": 413,
+     "nc": 3,
+     "add": 402,
      "del": 763,
      "fc": 23,
      "cr": "12-02 12:37",
@@ -60,8 +102,8 @@
     }
    ],
    "created": "12-02 12:37",
-   "drive": false,
-   "drvurl": "",
+   "drive": true,
+   "drvurl": "https://drive.google.com/file/d/1KWZhAZB6R9R4JHtN8MUgnGIA_PwGjCcs/view",
    "cop": 0,
    "unres": 0,
    "rvw": {
