@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 13:15",
+ "updated": "2026-12-02 13:32",
  "repo": "dialog-inc/w3package_v2",
  "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
  "common": [
@@ -43,7 +43,26 @@
      "br": null
     }
    ],
-   "r810": [],
+   "r810": [
+    {
+     "num": 14388,
+     "cf": "ok",
+     "st": "open",
+     "nc": 2,
+     "add": 732,
+     "del": 130,
+     "fc": 16,
+     "cr": "12-02 13:26",
+     "rv": {
+      "ap": [],
+      "ch": [],
+      "pd": [
+       "bien"
+      ]
+     },
+     "br": "1130"
+    }
+   ],
    "created": "12-02 13:05",
    "drive": true,
    "drvurl": "https://drive.google.com/file/d/1kIU4TwcX2cbQ3wWwo-g7z3TNNQ6jiRX2/view?usp=sharing",
