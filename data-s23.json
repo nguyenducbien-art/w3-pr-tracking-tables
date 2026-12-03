@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03 13:11",
+ "updated": "2026-12-03 13:17",
  "repo": "dialog-inc/w3package_v2",
  "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
  "common": [
@@ -39,7 +39,9 @@
      "rv": {
       "ap": [],
       "ch": [],
-      "pd": []
+      "pd": [
+       "bien"
+      ]
      },
      "br": null
     }
@@ -57,7 +59,9 @@
      "rv": {
       "ap": [],
       "ch": [],
-      "pd": []
+      "pd": [
+       "bien"
+      ]
      },
      "br": "1130"
     }
@@ -70,7 +74,9 @@
    "rvw": {
     "ap": [],
     "ch": [],
-    "pd": []
+    "pd": [
+     "bien"
+    ]
    },
    "title": "業務エラー (ErrUsr) の HTTP ステータスを W3 本体と同じ 500 に戻す",
    "cm": true
