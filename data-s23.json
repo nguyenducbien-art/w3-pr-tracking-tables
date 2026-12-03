@@ -1,8 +1,9 @@
 {
- "updated": "2026-12-03 01:20",
+ "updated": "2026-12-03 12:59",
  "repo": "dialog-inc/w3package_v2",
  "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
  "common": [
+  "2317",
   "2347",
   "2333",
   "2343",
@@ -20,6 +21,60 @@
  "invalidBase": [],
  "scaffoldBranch": "mimosa/frontend/develop/scaffold (r1130 + r1102 + r1019 + r1005 + r0921 + r0907 + r0824 + r0810)",
  "main": [
+  {
+   "ticket": "2317",
+   "dev": "khoa",
+   "bien": false,
+   "sid": "",
+   "base": [
+    {
+     "num": 14418,
+     "cf": "ok",
+     "st": "open",
+     "nc": 1,
+     "add": 41,
+     "del": 21,
+     "fc": 8,
+     "cr": "12-03 12:48",
+     "rv": {
+      "ap": [],
+      "ch": [],
+      "pd": []
+     },
+     "br": null
+    }
+   ],
+   "r810": [
+    {
+     "num": 14419,
+     "cf": "ok",
+     "st": "open",
+     "nc": 2,
+     "add": 43,
+     "del": 23,
+     "fc": 9,
+     "cr": "12-03 12:48",
+     "rv": {
+      "ap": [],
+      "ch": [],
+      "pd": []
+     },
+     "br": "1130"
+    }
+   ],
+   "created": "12-03 12:48",
+   "drive": false,
+   "drvurl": "",
+   "cop": 0,
+   "unres": 0,
+   "rvw": {
+    "ap": [],
+    "ch": [],
+    "pd": []
+   },
+   "title": "業務エラー (ErrUsr) の HTTP ステータスを W3 本体と同じ 500 に戻す",
+   "cm": true
+  },
   {
    "ticket": "2347",
    "dev": "khoa",
