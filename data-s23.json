@@ -1,8 +1,9 @@
 {
- "updated": "2026-12-04 11:57",
+ "updated": "2026-12-04 14:27",
  "repo": "dialog-inc/w3package_v2",
  "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
  "common": [
+  "2330",
   "2317",
   "2347",
   "2333",
@@ -21,6 +22,60 @@
  "invalidBase": [],
  "scaffoldBranch": "mimosa/frontend/develop/scaffold (r1130 + r1102 + r1019 + r1005 + r0921 + r0907 + r0824 + r0810)",
  "main": [
+  {
+   "ticket": "2330",
+   "dev": "bien",
+   "bien": true,
+   "sid": "",
+   "base": [
+    {
+     "num": 14446,
+     "cf": "ok",
+     "st": "open",
+     "nc": 3,
+     "add": 2577,
+     "del": 5397,
+     "fc": 141,
+     "cr": "12-04 14:26",
+     "rv": {
+      "ap": [],
+      "ch": [],
+      "pd": []
+     },
+     "br": null
+    }
+   ],
+   "r810": [
+    {
+     "num": 14447,
+     "cf": "ok",
+     "st": "open",
+     "nc": 3,
+     "add": 2577,
+     "del": 5397,
+     "fc": 141,
+     "cr": "12-04 14:26",
+     "rv": {
+      "ap": [],
+      "ch": [],
+      "pd": []
+     },
+     "br": "1130"
+    }
+   ],
+   "created": "12-04 14:26",
+   "drive": true,
+   "drvurl": "https://drive.google.com/file/d/1T6vRNG8jR0_tyC29RD98tl8RriLwfQGa/view",
+   "cop": 0,
+   "unres": 0,
+   "rvw": {
+    "ap": [],
+    "ch": [],
+    "pd": []
+   },
+   "title": "請求可否一括変更ダイアログを共通化し、入力待ちのローディング・通信失敗時の扱い・ラジオの表示名・見た目を直す",
+   "cm": true
+  },
   {
    "ticket": "2317",
    "dev": "khoa",
