@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 16:04",
+ "updated": "2026-12-04 16:10",
  "repo": "dialog-inc/w3package_v2",
  "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
  "common": [
@@ -40,7 +40,9 @@
      "rv": {
       "ap": [],
       "ch": [],
-      "pd": []
+      "pd": [
+       "khoa"
+      ]
      },
      "br": null
     }
@@ -58,7 +60,9 @@
      "rv": {
       "ap": [],
       "ch": [],
-      "pd": []
+      "pd": [
+       "khoa"
+      ]
      },
      "br": "1130"
     }
@@ -71,7 +75,9 @@
    "rvw": {
     "ap": [],
     "ch": [],
-    "pd": []
+    "pd": [
+     "khoa"
+    ]
    },
    "title": "請求可否一括変更ダイアログを共通化し、入力待ちのローディング・通信失敗時の扱い・ラジオの表示名・見た目を直す",
    "cm": true
