@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 07:45",
+ "updated": "2026-12-04 08:23",
  "impl": {
   "2314": {
    "pic": null,
@@ -956,12 +956,12 @@
    "st": "todo"
   },
   "2279": {
-   "pic": null,
-   "st": "todo"
+   "pic": "RK_ソン/ヴォー・フック・",
+   "st": "done"
   },
   "2276": {
-   "pic": null,
-   "st": "todo"
+   "pic": "Khoa",
+   "st": "done"
   },
   "2273": {
    "pic": null,
@@ -1024,8 +1024,8 @@
    "st": "todo"
   },
   "2228": {
-   "pic": null,
-   "st": "todo"
+   "pic": "RK_ソン/ヴォー・フック・",
+   "st": "done"
   },
   "2225": {
    "pic": null,
@@ -1045,7 +1045,7 @@
   },
   "2213": {
    "pic": "Khoa",
-   "st": "todo"
+   "st": "done"
   },
   "2210": {
    "pic": null,
@@ -1065,11 +1065,11 @@
   },
   "2198": {
    "pic": "Khoa",
-   "st": "wip"
+   "st": "done"
   },
   "2195": {
    "pic": "Khoa",
-   "st": "wip"
+   "st": "done"
   },
   "2189": {
    "pic": "Khoa",
