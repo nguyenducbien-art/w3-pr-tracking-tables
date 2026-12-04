@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03 16:35",
+ "updated": "2026-12-04 11:11",
  "repo": "dialog-inc/w3package_v2",
  "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
  "common": [
@@ -99,7 +99,9 @@
      "rv": {
       "ap": [],
       "ch": [],
-      "pd": []
+      "pd": [
+       "bien"
+      ]
      },
      "br": null
     }
@@ -132,7 +134,9 @@
    "rvw": {
     "ap": [],
     "ch": [],
-    "pd": []
+    "pd": [
+     "bien"
+    ]
    },
    "title": "共通ダイアログを閉じたときのフォーカスの移動先を画面から指定できるようにする",
    "cm": true
@@ -213,7 +217,9 @@
      "rv": {
       "ap": [],
       "ch": [],
-      "pd": []
+      "pd": [
+       "khoa"
+      ]
      },
      "br": null
     }
@@ -244,7 +250,9 @@
    "rvw": {
     "ap": [],
     "ch": [],
-    "pd": []
+    "pd": [
+     "khoa"
+    ]
    },
    "title": "項目表示設定 3 画面のトグルスイッチとドラッグ＆ドロップ補助処理を共通化し、Shift の行選択を AngularJS に合わせる",
    "cm": true
