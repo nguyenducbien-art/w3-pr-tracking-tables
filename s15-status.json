@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 11:46",
+ "updated": "2026-12-08 10:07",
  "impl": {
   "2314": {
    "pic": null,
@@ -924,7 +924,7 @@
    "st": "done"
   },
   "2316": {
-   "pic": null,
+   "pic": "Biên",
    "st": "todo"
   },
   "2312": {
@@ -964,12 +964,12 @@
    "st": "done"
   },
   "2273": {
-   "pic": null,
-   "st": "todo"
+   "pic": "RK_ソン/ヴォー・フック・",
+   "st": "done"
   },
   "2270": {
-   "pic": null,
-   "st": "todo"
+   "pic": "Biên",
+   "st": "done"
   },
   "2267": {
    "pic": null,
@@ -1000,8 +1000,8 @@
    "st": "todo"
   },
   "2246": {
-   "pic": null,
-   "st": "todo"
+   "pic": "RK_ソン/ヴォー・フック・",
+   "st": "done"
   },
   "2243": {
    "pic": "Khoa",
@@ -1012,8 +1012,8 @@
    "st": "todo"
   },
   "2237": {
-   "pic": null,
-   "st": "todo"
+   "pic": "Biên",
+   "st": "done"
   },
   "2234": {
    "pic": null,
@@ -1028,16 +1028,16 @@
    "st": "done"
   },
   "2225": {
-   "pic": null,
-   "st": "todo"
+   "pic": "RK_ソン/ヴォー・フック・",
+   "st": "wip"
   },
   "2222": {
-   "pic": null,
-   "st": "todo"
+   "pic": "Khoa",
+   "st": "wip"
   },
   "2219": {
-   "pic": null,
-   "st": "todo"
+   "pic": "RK_ソン/ヴォー・フック・",
+   "st": "wip"
   },
   "2216": {
    "pic": null,
@@ -1052,8 +1052,8 @@
    "st": "todo"
   },
   "2207": {
-   "pic": null,
-   "st": "todo"
+   "pic": "Khoa",
+   "st": "done"
   },
   "2204": {
    "pic": null,
