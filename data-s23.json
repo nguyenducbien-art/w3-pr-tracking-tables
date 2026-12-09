@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08 19:15",
+ "updated": "2026-12-09 21:40",
  "repo": "dialog-inc/w3package_v2",
  "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
  "common": [
@@ -23,6 +23,43 @@
  "invalidBase": [],
  "scaffoldBranch": "mimosa/frontend/develop/scaffold (r1130 + r1102 + r1019 + r1005 + r0921 + r0907 + r0824 + r0810)",
  "main": [
+  {
+   "ticket": "2441",
+   "dev": "kanayam",
+   "bien": false,
+   "sid": "",
+   "base": [
+    {
+     "num": 14538,
+     "cf": "ok",
+     "st": "open",
+     "nc": 1,
+     "add": 3,
+     "del": 3,
+     "fc": 1,
+     "cr": "12-09 21:36",
+     "rv": {
+      "ap": [],
+      "ch": [],
+      "pd": []
+     },
+     "br": null
+    }
+   ],
+   "r810": [],
+   "created": "12-09 21:36",
+   "drive": false,
+   "drvurl": "",
+   "cop": 0,
+   "unres": 0,
+   "rvw": {
+    "ap": [],
+    "ch": [],
+    "pd": []
+   },
+   "title": "契約情報のリファレンスの権限の記述を STG で確かめた結果に直す",
+   "cm": false
+  },
   {
    "ticket": "2191",
    "dev": "bien",
