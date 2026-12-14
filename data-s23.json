@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09 22:00",
+ "updated": "2026-12-14 20:54",
  "repo": "dialog-inc/w3package_v2",
  "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
  "common": [
@@ -31,7 +31,7 @@
    "base": [
     {
      "num": 14538,
-     "cf": "ok",
+     "cf": "bad",
      "st": "open",
      "nc": 2,
      "add": 3,
@@ -68,7 +68,7 @@
    "base": [
     {
      "num": 14493,
-     "cf": "ok",
+     "cf": "bad",
      "st": "open",
      "nc": 2,
      "add": 1979,
@@ -122,7 +122,7 @@
    "base": [
     {
      "num": 14446,
-     "cf": "ok",
+     "cf": "bad",
      "st": "open",
      "nc": 5,
      "add": 2671,
@@ -182,7 +182,7 @@
    "base": [
     {
      "num": 14418,
-     "cf": "ok",
+     "cf": "bad",
      "st": "open",
      "nc": 1,
      "add": 41,
@@ -242,7 +242,7 @@
    "base": [
     {
      "num": 14387,
-     "cf": "ok",
+     "cf": "bad",
      "st": "open",
      "nc": 1,
      "add": 375,
@@ -302,7 +302,7 @@
    "base": [
     {
      "num": 14386,
-     "cf": "ok",
+     "cf": "bad",
      "st": "open",
      "nc": 1,
      "add": 567,
@@ -360,7 +360,7 @@
    "base": [
     {
      "num": 14383,
-     "cf": "ok",
+     "cf": "bad",
      "st": "open",
      "nc": 3,
      "add": 402,
@@ -786,7 +786,7 @@
    "base": [
     {
      "num": 14344,
-     "cf": "ok",
+     "cf": "bad",
      "st": "open",
      "nc": 4,
      "add": 370,
@@ -844,7 +844,7 @@
    "base": [
     {
      "num": 14340,
-     "cf": "ok",
+     "cf": "bad",
      "st": "open",
      "nc": 2,
      "add": 237,
@@ -904,7 +904,7 @@
    "base": [
     {
      "num": 14326,
-     "cf": "ok",
+     "cf": "bad",
      "st": "open",
      "nc": 1,
      "add": 115,
@@ -964,7 +964,7 @@
    "base": [
     {
      "num": 14324,
-     "cf": "ok",
+     "cf": "bad",
      "st": "draft",
      "nc": 7,
      "add": 162,
@@ -1024,7 +1024,7 @@
    "base": [
     {
      "num": 14323,
-     "cf": "ok",
+     "cf": "bad",
      "st": "open",
      "nc": 1,
      "add": 315,
@@ -1084,7 +1084,7 @@
    "bien": true,
    "pr": {
     "num": 14365,
-    "cf": "ok",
+    "cf": "bad",
     "st": "open",
     "nc": 1,
     "add": 7,
