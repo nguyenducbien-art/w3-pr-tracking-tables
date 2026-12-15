@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 12:39",
+ "updated": "2026-12-15 12:48",
  "repo": "dialog-inc/w3package_v2",
  "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
  "common": [
@@ -26,6 +26,43 @@
  "invalidBase": [],
  "scaffoldBranch": "mimosa/frontend/develop/scaffold (r1130 + r1102 + r1019 + r1005 + r0921 + r0907 + r0824 + r0810)",
  "main": [
+  {
+   "ticket": "2457",
+   "dev": "kanayam",
+   "bien": false,
+   "sid": "",
+   "base": [
+    {
+     "num": 14642,
+     "cf": "ok",
+     "st": "merged",
+     "nc": 1,
+     "add": 13,
+     "del": 9,
+     "fc": 2,
+     "cr": "12-15 12:44",
+     "rv": {
+      "ap": [],
+      "ch": [],
+      "pd": []
+     },
+     "br": null
+    }
+   ],
+   "r810": [],
+   "created": "12-15 12:44",
+   "drive": false,
+   "drvurl": "",
+   "cop": 0,
+   "unres": 0,
+   "rvw": {
+    "ap": [],
+    "ch": [],
+    "pd": []
+   },
+   "title": "デザインの置き換えで決めた5件を規約に書き入れる",
+   "cm": false
+  },
   {
    "ticket": "2329",
    "dev": "bien",
@@ -71,7 +108,7 @@
    "base": [
     {
      "num": 14635,
-     "cf": "ok",
+     "cf": "bad",
      "st": "open",
      "nc": 2,
      "add": 16,
