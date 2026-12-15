@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 13:33",
+ "updated": "2026-12-15 13:54",
  "repo": "dialog-inc/w3package_v2",
  "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
  "common": [
@@ -10,6 +10,43 @@
  "invalidBase": [],
  "scaffoldBranch": "mimosa/frontend/develop/scaffold (r1214 + r1130 + r1102 + r1019 + r1005 + r0921 + r0907 + r0824 + r0810)",
  "main": [
+  {
+   "ticket": "2460",
+   "dev": "kanayam",
+   "bien": false,
+   "sid": "",
+   "base": [
+    {
+     "num": 14645,
+     "cf": "ok",
+     "st": "merged",
+     "nc": 1,
+     "add": 2,
+     "del": 1,
+     "fc": 2,
+     "cr": "12-15 13:50",
+     "rv": {
+      "ap": [],
+      "ch": [],
+      "pd": []
+     },
+     "br": null
+    }
+   ],
+   "r810": [],
+   "created": "12-15 13:50",
+   "drive": false,
+   "drvurl": "",
+   "cop": 0,
+   "unres": 0,
+   "rvw": {
+    "ap": [],
+    "ch": [],
+    "pd": []
+   },
+   "title": "規約 UI-NEW-22 から PCスキャン検品の青いボタンの例外を消す",
+   "cm": false
+  },
   {
    "ticket": "2457",
    "dev": "kanayam",
@@ -109,7 +146,7 @@
    "base": [
     {
      "num": 14635,
-     "cf": "ok",
+     "cf": "bad",
      "st": "open",
      "nc": 3,
      "add": 16,
