@@ -28,7 +28,7 @@ EXCLUDE = {"1495", "1479", "1497"}       # ticket ẩn hẳn khỏi bảng (mọ
 # ĐẶC CÁCH dev: khi PR gốc của người sở hữu màn bị CLOSED (bị gh_list lọc) + chỉ còn PR fix của
 # người khác được merge → dev tự suy sẽ SAI. Map {ticket: dev-short} ép đúng người sở hữu.
 FORCE_DEV = {}                            # (Sprint 17 chưa có ca nào)
-R_BRANCHES = ("r20260810", "r20260921", "r20261005", "r20261019", "r20261102", "r20261130")   # r20261102 = nhánh r của Sprint 21 (tạo 02/11); r20261130 = Sprint 23 (PR mới của ticket S21/22)
+R_BRANCHES = ("r20260810", "r20260921", "r20261005", "r20261019", "r20261102", "r20261130", "r20261214")   # r20261102 = nhánh r của Sprint 21 (tạo 02/11); r20261130 = Sprint 23 (PR mới của ticket S21/22)
 SCAFFOLD_BRANCHES = ("r20261102_scaffold", "r20261019_scaffold", "r20261005_scaffold", "r20260921_scaffold", "r20260907_scaffold", "r20260824_scaffold", "r20260810_scaffold")
 SCAFFOLD_LABEL = "scaffold (r1102 + r1019 + r1005 + r0921 + r0907 + r0824 + r0810)"   # nhãn tiêu đề bảng phụ (RENDER_JS lấy phần sau dấu /)
 
@@ -92,7 +92,7 @@ def ticket_from_title(t):
 def is_sync(seg):
     if seg in ('base','r20260629','r20260713','r20260713_scaffold','r20260810','r20260810_scaffold',
                'r20260824_scaffold','r20260907_scaffold','r20260921','r20260921_scaffold',
-               'r20261005','r20261005_scaffold','r20261019','r20261019_scaffold','r20261102','r20261102_scaffold','r20261130','r20261130_scaffold','per-sprint'): return True
+               'r20261005','r20261005_scaffold','r20261019','r20261019_scaffold','r20261102','r20261102_scaffold','r20261130','r20261130_scaffold','r20261214','r20261214_scaffold','per-sprint'): return True
     if re.match(r'^pr\d+', seg): return True
     if 'evidences' in seg: return True
     if re.match(r'^r2026\d{4}-', seg): return True
