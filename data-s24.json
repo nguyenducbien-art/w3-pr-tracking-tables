@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 14:18",
+ "updated": "2026-12-15 14:30",
  "repo": "dialog-inc/w3package_v2",
  "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
  "common": [
@@ -283,7 +283,7 @@
        "bien"
       ]
      },
-     "br": "1130"
+     "br": "1214"
     }
    ],
    "created": "12-01 11:48",
@@ -343,7 +343,7 @@
        "bien"
       ]
      },
-     "br": "1130"
+     "br": "1214"
     }
    ],
    "created": "12-01 10:18",
