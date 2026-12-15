@@ -11,6 +11,10 @@ PR_SPRINT = {
     13068: 17,   # AR-2037 fix tiếp → r20260810 (tạo 28/09) — việc Sprint 17; user yêu cầu 28/09
     13072: 15,   # AR-1551 fix tiếp → r20260810 (tạo 28/09) — việc Sprint 15+16; user yêu cầu 28/09
     13073: 15,   # AR-1655 port → base (tạo 28/09) — việc Sprint 15+16; user yêu cầu 28/09
+    14340: 24,   # AR-2332 common EditSection → base (tạo 01/12) — ticket dời sang Sprint 24; user yêu cầu 15/12
+    14348: 24,   # AR-2332 → r20261130 (tạo 01/12) — ticket dời sang Sprint 24; user yêu cầu 15/12
+    14324: 24,   # AR-2334 common DataTable → base (tạo 01/12, Draft, 保留) — dời sang Sprint 24; user yêu cầu 15/12
+    14329: 24,   # AR-2334 → r20261130 (tạo 01/12, 保留) — dời sang Sprint 24; user yêu cầu 15/12
 }
 
 
