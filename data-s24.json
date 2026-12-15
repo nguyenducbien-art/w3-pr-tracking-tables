@@ -1,17 +1,58 @@
 {
- "updated": "2026-12-15 14:30",
+ "updated": "2026-12-15 14:52",
  "repo": "dialog-inc/w3package_v2",
  "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
  "common": [
-  "2329",
   "2348",
   "2335",
+  "2329",
   "2332",
   "2334"
  ],
  "invalidBase": [],
  "scaffoldBranch": "mimosa/frontend/develop/scaffold (r1214 + r1130 + r1102 + r1019 + r1005 + r0921 + r0907 + r0824 + r0810)",
  "main": [
+  {
+   "ticket": "2348",
+   "dev": "khoa",
+   "bien": false,
+   "sid": "",
+   "base": [
+    {
+     "num": 14649,
+     "cf": "ok",
+     "st": "open",
+     "nc": 4,
+     "add": 16,
+     "del": 8,
+     "fc": 5,
+     "cr": "12-15 14:47",
+     "rv": {
+      "ap": [],
+      "ch": [],
+      "pd": [
+       "bien"
+      ]
+     },
+     "br": null
+    }
+   ],
+   "r810": [],
+   "created": "12-15 14:47",
+   "drive": false,
+   "drvurl": "",
+   "cop": 0,
+   "unres": 0,
+   "rvw": {
+    "ap": [],
+    "ch": [],
+    "pd": [
+     "bien"
+    ]
+   },
+   "title": "Server Action の呼び出し自体の失敗を funcHandler で受ける例外を ERR-NEW-03 に加え、settleServerAction で受けて unstable_rethrow を通す決まりを書く",
+   "cm": true
+  },
   {
    "ticket": "2460",
    "dev": "kanayam",
@@ -87,6 +128,66 @@
    "cm": false
   },
   {
+   "ticket": "2335",
+   "dev": "khoa",
+   "bien": false,
+   "sid": "",
+   "base": [
+    {
+     "num": 14648,
+     "cf": "ok",
+     "st": "open",
+     "nc": 2,
+     "add": 499,
+     "del": 20,
+     "fc": 9,
+     "cr": "12-15 14:47",
+     "rv": {
+      "ap": [],
+      "ch": [],
+      "pd": [
+       "bien"
+      ]
+     },
+     "br": null
+    }
+   ],
+   "r810": [
+    {
+     "num": 14641,
+     "cf": "ok",
+     "st": "open",
+     "nc": 3,
+     "add": 615,
+     "del": 70,
+     "fc": 13,
+     "cr": "12-15 12:13",
+     "rv": {
+      "ap": [],
+      "ch": [],
+      "pd": [
+       "bien"
+      ]
+     },
+     "br": "1214"
+    }
+   ],
+   "created": "12-15 12:13",
+   "drive": true,
+   "drvurl": "https://drive.google.com/file/d/124BRQ3HZJMpFC75_QuqUKLjb8AZbNVYj/view?usp=sharing",
+   "cop": 0,
+   "unres": 0,
+   "rvw": {
+    "ap": [],
+    "ch": [],
+    "pd": [
+     "bien"
+    ]
+   },
+   "title": "IF出力ダイアログの送信で送信準備の文言とサーバーの文言を出し、送信完了で閉じたときだけ一覧を取り直す（112・134）",
+   "cm": true
+  },
+  {
    "ticket": "2329",
    "dev": "bien",
    "bien": true,
@@ -138,107 +239,6 @@
     "pd": []
    },
    "title": "サーバーの固定文言のうち年月・番号を含むものを表示言語へ翻訳する",
-   "cm": true
-  },
-  {
-   "ticket": "2348",
-   "dev": "khoa",
-   "bien": false,
-   "sid": "",
-   "base": [
-    {
-     "num": 14635,
-     "cf": "ok",
-     "st": "open",
-     "nc": 4,
-     "add": 16,
-     "del": 8,
-     "fc": 5,
-     "cr": "12-15 11:21",
-     "rv": {
-      "ap": [],
-      "ch": [],
-      "pd": [
-       "bien"
-      ]
-     },
-     "br": null
-    }
-   ],
-   "r810": [],
-   "created": "12-15 11:21",
-   "drive": false,
-   "drvurl": "",
-   "cop": 1,
-   "unres": 0,
-   "rvw": {
-    "ap": [],
-    "ch": [],
-    "pd": [
-     "bien"
-    ]
-   },
-   "title": "Server Action の呼び出し自体の失敗を funcHandler で受ける例外を ERR-NEW-03 に加え、settleServerAction で受けて unstable_rethrow を通す決まりを書く",
-   "cm": true
-  },
-  {
-   "ticket": "2335",
-   "dev": "khoa",
-   "bien": false,
-   "sid": "",
-   "base": [
-    {
-     "num": 14634,
-     "cf": "ok",
-     "st": "open",
-     "nc": 2,
-     "add": 499,
-     "del": 20,
-     "fc": 9,
-     "cr": "12-15 11:14",
-     "rv": {
-      "ap": [],
-      "ch": [],
-      "pd": [
-       "bien"
-      ]
-     },
-     "br": null
-    }
-   ],
-   "r810": [
-    {
-     "num": 14641,
-     "cf": "ok",
-     "st": "open",
-     "nc": 3,
-     "add": 615,
-     "del": 70,
-     "fc": 13,
-     "cr": "12-15 12:13",
-     "rv": {
-      "ap": [],
-      "ch": [],
-      "pd": [
-       "bien"
-      ]
-     },
-     "br": "1214"
-    }
-   ],
-   "created": "12-15 11:14",
-   "drive": true,
-   "drvurl": "https://drive.google.com/file/d/124BRQ3HZJMpFC75_QuqUKLjb8AZbNVYj/view?usp=sharing",
-   "cop": 1,
-   "unres": 0,
-   "rvw": {
-    "ap": [],
-    "ch": [],
-    "pd": [
-     "bien"
-    ]
-   },
-   "title": "IF出力ダイアログの送信で、送信準備の文言を出し、送信失敗はサーバーの文言を出し、送信完了で閉じたかを返す",
    "cm": true
   },
   {
