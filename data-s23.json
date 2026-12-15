@@ -1,8 +1,9 @@
 {
- "updated": "2026-12-15 11:17",
+ "updated": "2026-12-15 11:29",
  "repo": "dialog-inc/w3package_v2",
  "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
  "common": [
+  "2348",
   "2335",
   "2191",
   "2330",
@@ -25,6 +26,47 @@
  "scaffoldBranch": "mimosa/frontend/develop/scaffold (r1130 + r1102 + r1019 + r1005 + r0921 + r0907 + r0824 + r0810)",
  "main": [
   {
+   "ticket": "2348",
+   "dev": "khoa",
+   "bien": false,
+   "sid": "",
+   "base": [
+    {
+     "num": 14635,
+     "cf": "ok",
+     "st": "open",
+     "nc": 1,
+     "add": 16,
+     "del": 8,
+     "fc": 5,
+     "cr": "12-15 11:21",
+     "rv": {
+      "ap": [],
+      "ch": [],
+      "pd": [
+       "bien"
+      ]
+     },
+     "br": null
+    }
+   ],
+   "r810": [],
+   "created": "12-15 11:21",
+   "drive": false,
+   "drvurl": "",
+   "cop": 0,
+   "unres": 0,
+   "rvw": {
+    "ap": [],
+    "ch": [],
+    "pd": [
+     "bien"
+    ]
+   },
+   "title": "Server Action の呼び出し自体の失敗を funcHandler で受ける例外を ERR-NEW-03 に加え、settleServerAction で受けて unstable_rethrow を通す決まりを書く",
+   "cm": true
+  },
+  {
    "ticket": "2335",
    "dev": "khoa",
    "bien": false,
@@ -42,21 +84,25 @@
      "rv": {
       "ap": [],
       "ch": [],
-      "pd": []
+      "pd": [
+       "bien"
+      ]
      },
      "br": null
     }
    ],
    "r810": [],
    "created": "12-15 11:14",
-   "drive": false,
-   "drvurl": "",
-   "cop": 0,
-   "unres": 0,
+   "drive": true,
+   "drvurl": "https://drive.google.com/file/d/124BRQ3HZJMpFC75_QuqUKLjb8AZbNVYj/view?usp=sharing",
+   "cop": 1,
+   "unres": 1,
    "rvw": {
     "ap": [],
     "ch": [],
-    "pd": []
+    "pd": [
+     "bien"
+    ]
    },
    "title": "IF出力ダイアログの送信で、送信準備の文言を出し、送信失敗はサーバーの文言を出し、送信完了で閉じたかを返す",
    "cm": true
