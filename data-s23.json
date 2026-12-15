@@ -1,8 +1,9 @@
 {
- "updated": "2026-12-15 00:02",
+ "updated": "2026-12-15 11:17",
  "repo": "dialog-inc/w3package_v2",
  "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
  "common": [
+  "2335",
   "2191",
   "2330",
   "2317",
@@ -23,6 +24,43 @@
  "invalidBase": [],
  "scaffoldBranch": "mimosa/frontend/develop/scaffold (r1130 + r1102 + r1019 + r1005 + r0921 + r0907 + r0824 + r0810)",
  "main": [
+  {
+   "ticket": "2335",
+   "dev": "khoa",
+   "bien": false,
+   "sid": "",
+   "base": [
+    {
+     "num": 14634,
+     "cf": "ok",
+     "st": "open",
+     "nc": 1,
+     "add": 500,
+     "del": 20,
+     "fc": 9,
+     "cr": "12-15 11:14",
+     "rv": {
+      "ap": [],
+      "ch": [],
+      "pd": []
+     },
+     "br": null
+    }
+   ],
+   "r810": [],
+   "created": "12-15 11:14",
+   "drive": false,
+   "drvurl": "",
+   "cop": 0,
+   "unres": 0,
+   "rvw": {
+    "ap": [],
+    "ch": [],
+    "pd": []
+   },
+   "title": "IF出力ダイアログの送信で、送信準備の文言を出し、送信失敗はサーバーの文言を出し、送信完了で閉じたかを返す",
+   "cm": true
+  },
   {
    "ticket": "2441",
    "dev": "kanayam",
