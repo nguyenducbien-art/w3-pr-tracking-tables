@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 13:34",
+ "updated": "2026-12-15 14:07",
  "repo": "dialog-inc/w3package_v2",
  "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
  "common": [
@@ -15,9 +15,7 @@
   "2342",
   "2349",
   "2399",
-  "2332",
   "2331",
-  "2334",
   "2346"
  ],
  "invalidBase": [],
@@ -837,66 +835,6 @@
    "cm": true
   },
   {
-   "ticket": "2332",
-   "dev": "khoa",
-   "bien": false,
-   "sid": "",
-   "base": [
-    {
-     "num": 14340,
-     "cf": "bad",
-     "st": "open",
-     "nc": 2,
-     "add": 237,
-     "del": 14,
-     "fc": 6,
-     "cr": "12-01 11:48",
-     "rv": {
-      "ap": [],
-      "ch": [],
-      "pd": [
-       "bien"
-      ]
-     },
-     "br": null
-    }
-   ],
-   "r810": [
-    {
-     "num": 14348,
-     "cf": "ok",
-     "st": "open",
-     "nc": 2,
-     "add": 237,
-     "del": 14,
-     "fc": 6,
-     "cr": "12-01 13:35",
-     "rv": {
-      "ap": [],
-      "ch": [],
-      "pd": [
-       "bien"
-      ]
-     },
-     "br": "1130"
-    }
-   ],
-   "created": "12-01 11:48",
-   "drive": true,
-   "drvurl": "https://drive.google.com/file/d/1ajya3WZeCBjYRTazkhsVyRsaQ5U0bh36/view?usp=sharing",
-   "cop": 0,
-   "unres": 0,
-   "rvw": {
-    "ap": [],
-    "ch": [],
-    "pd": [
-     "bien"
-    ]
-   },
-   "title": "編集セクションの項目ラベルを入力欄と結び付ける",
-   "cm": true
-  },
-  {
    "ticket": "2331",
    "dev": "khoa",
    "bien": false,
@@ -954,66 +892,6 @@
     ]
    },
    "title": "列設定・区分の選択肢の取得を中断シグナルで止められるようにする",
-   "cm": true
-  },
-  {
-   "ticket": "2334",
-   "dev": "khoa",
-   "bien": false,
-   "sid": "",
-   "base": [
-    {
-     "num": 14324,
-     "cf": "bad",
-     "st": "draft",
-     "nc": 7,
-     "add": 162,
-     "del": 4,
-     "fc": 4,
-     "cr": "12-01 10:18",
-     "rv": {
-      "ap": [],
-      "ch": [],
-      "pd": [
-       "bien"
-      ]
-     },
-     "br": null
-    }
-   ],
-   "r810": [
-    {
-     "num": 14329,
-     "cf": "ok",
-     "st": "open",
-     "nc": 4,
-     "add": 166,
-     "del": 6,
-     "fc": 6,
-     "cr": "12-01 11:10",
-     "rv": {
-      "ap": [],
-      "ch": [],
-      "pd": [
-       "bien"
-      ]
-     },
-     "br": "1130"
-    }
-   ],
-   "created": "12-01 10:18",
-   "drive": true,
-   "drvurl": "https://drive.google.com/file/d/1OXcN_ht5PB2xRt_T0QAxtdAEwk4VgO6W/view",
-   "cop": 0,
-   "unres": 0,
-   "rvw": {
-    "ap": [],
-    "ch": [],
-    "pd": [
-     "bien"
-    ]
-   },
-   "title": "共通 DataTable で列の見出しの寄せを指定できるようにする",
    "cm": true
   },
   {
