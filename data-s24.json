@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 13:39",
+ "updated": "2026-12-16 13:50",
  "repo": "dialog-inc/w3package_v2",
  "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
  "common": [
@@ -37,7 +37,24 @@
      "br": null
     }
    ],
-   "r810": [],
+   "r810": [
+    {
+     "num": 14678,
+     "cf": "ok",
+     "st": "open",
+     "nc": 2,
+     "add": 17,
+     "del": 1,
+     "fc": 2,
+     "cr": "12-16 13:39",
+     "rv": {
+      "ap": [],
+      "ch": [],
+      "pd": []
+     },
+     "br": "1214"
+    }
+   ],
    "created": "12-16 12:32",
    "drive": true,
    "drvurl": "https://drive.google.com/file/d/1crftpJ-dTD72u7sZugkJdLtLRMtcT2R9/view",
@@ -74,7 +91,24 @@
      "br": null
     }
    ],
-   "r810": [],
+   "r810": [
+    {
+     "num": 14677,
+     "cf": "ok",
+     "st": "open",
+     "nc": 3,
+     "add": 97,
+     "del": 22,
+     "fc": 2,
+     "cr": "12-16 13:39",
+     "rv": {
+      "ap": [],
+      "ch": [],
+      "pd": []
+     },
+     "br": "1214"
+    }
+   ],
    "created": "12-16 12:32",
    "drive": true,
    "drvurl": "https://drive.google.com/file/d/1IpCTL8c41-Nbj9oqU-P5vAJ91ImeadSU/view",
