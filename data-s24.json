@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 14:05",
+ "updated": "2026-12-16 14:16",
  "repo": "dialog-inc/w3package_v2",
  "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
  "common": [
@@ -290,11 +290,11 @@
      "fc": 9,
      "cr": "12-15 14:47",
      "rv": {
-      "ap": [],
-      "ch": [],
-      "pd": [
+      "ap": [
        "bien"
-      ]
+      ],
+      "ch": [],
+      "pd": []
      },
      "br": null
     }
@@ -303,18 +303,18 @@
     {
      "num": 14641,
      "cf": "ok",
-     "st": "open",
+     "st": "merged",
      "nc": 4,
      "add": 662,
      "del": 70,
      "fc": 13,
      "cr": "12-15 12:13",
      "rv": {
-      "ap": [],
-      "ch": [],
-      "pd": [
+      "ap": [
        "bien"
-      ]
+      ],
+      "ch": [],
+      "pd": []
      },
      "br": "1214"
     }
@@ -325,11 +325,11 @@
    "cop": 0,
    "unres": 0,
    "rvw": {
-    "ap": [],
-    "ch": [],
-    "pd": [
+    "ap": [
      "bien"
-    ]
+    ],
+    "ch": [],
+    "pd": []
    },
    "title": "IF出力ダイアログの送信で送信準備の文言とサーバーの文言を出し、送信完了で閉じたときだけ一覧を取り直す（112・134）",
    "cm": true
