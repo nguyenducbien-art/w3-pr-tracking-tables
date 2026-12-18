@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 15:43",
+ "updated": "2026-12-18 14:25",
  "repo": "dialog-inc/w3package_v2",
  "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
  "common": [
@@ -521,5 +521,36 @@
    "cm": true
   }
  ],
- "scaffold": []
+ "scaffold": [
+  {
+   "ticket": "—",
+   "dev": "bien",
+   "bien": true,
+   "pr": {
+    "num": 14750,
+    "cf": "ok",
+    "st": "open",
+    "nc": 5,
+    "add": 226,
+    "del": 44,
+    "fc": 26,
+    "cr": "12-18 14:21",
+    "rv": {
+     "ap": [],
+     "ch": [],
+     "pd": []
+    },
+    "up": null
+   },
+   "created": "12-18 14:21",
+   "cop": 0,
+   "unres": 0,
+   "rvw": {
+    "ap": [],
+    "ch": [],
+    "pd": []
+   },
+   "title": "共通修正 PR 5 件 (2330・2191・2343・2333・2331) の足場の変更を r20261214_scaffold へ切り出す"
+  }
+ ]
 }
