@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 20:16",
+ "updated": "2026-12-18 20:47",
  "repo": "dialog-inc/w3package_v2",
  "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
  "common": [
@@ -66,12 +66,12 @@
    "base": [
     {
      "num": 14493,
-     "cf": "bad",
+     "cf": "ok",
      "st": "open",
-     "nc": 3,
-     "add": 1924,
-     "del": 40,
-     "fc": 26,
+     "nc": 6,
+     "add": 1695,
+     "del": 21,
+     "fc": 25,
      "cr": "12-08 15:37",
      "rv": {
       "ap": [],
@@ -120,11 +120,11 @@
    "base": [
     {
      "num": 14446,
-     "cf": "bad",
+     "cf": "ok",
      "st": "open",
-     "nc": 6,
-     "add": 2570,
-     "del": 5381,
+     "nc": 9,
+     "add": 2472,
+     "del": 5239,
      "fc": 122,
      "cr": "12-04 14:26",
      "rv": {
@@ -180,12 +180,12 @@
    "base": [
     {
      "num": 14418,
-     "cf": "bad",
+     "cf": "ok",
      "st": "open",
-     "nc": 1,
-     "add": 41,
-     "del": 21,
-     "fc": 8,
+     "nc": 2,
+     "add": 35,
+     "del": 15,
+     "fc": 3,
      "cr": "12-03 12:48",
      "rv": {
       "ap": [],
@@ -842,9 +842,9 @@
    "base": [
     {
      "num": 14326,
-     "cf": "bad",
+     "cf": "ok",
      "st": "open",
-     "nc": 2,
+     "nc": 3,
      "add": 99,
      "del": 0,
      "fc": 4,
