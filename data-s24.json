@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 16:59",
+ "updated": "2026-12-18 17:10",
  "repo": "dialog-inc/w3package_v2",
  "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
  "common": [
@@ -522,6 +522,36 @@
   }
  ],
  "scaffold": [
+  {
+   "ticket": "—",
+   "dev": "bien",
+   "bien": true,
+   "pr": {
+    "num": 14766,
+    "cf": "bad",
+    "st": "open",
+    "nc": 6,
+    "add": 226,
+    "del": 44,
+    "fc": 26,
+    "cr": "12-18 16:59",
+    "rv": {
+     "ap": [],
+     "ch": [],
+     "pd": []
+    },
+    "up": "base"
+   },
+   "created": "12-18 16:59",
+   "cop": 0,
+   "unres": 0,
+   "rvw": {
+    "ap": [],
+    "ch": [],
+    "pd": []
+   },
+   "title": "r20261214_scaffold の足場資産更新を base に取り込み"
+  },
   {
    "ticket": "—",
    "dev": "bien",
