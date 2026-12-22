@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 20:17",
+ "updated": "2026-12-22 10:55",
  "repo": "dialog-inc/w3package_v2",
  "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
  "common": [
@@ -764,11 +764,11 @@
      "fc": 2,
      "cr": "11-12 11:03",
      "rv": {
-      "ap": [],
-      "ch": [],
-      "pd": [
+      "ap": [
        "bien"
-      ]
+      ],
+      "ch": [],
+      "pd": []
      },
      "br": null
     }
@@ -797,11 +797,11 @@
    "cop": 0,
    "unres": 0,
    "rvw": {
-    "ap": [],
-    "ch": [],
-    "pd": [
+    "ap": [
      "bien"
-    ]
+    ],
+    "ch": [],
+    "pd": []
    },
    "title": "在庫変更明細の一覧の並べ替えの最後に主キーを加える",
    "cm": true

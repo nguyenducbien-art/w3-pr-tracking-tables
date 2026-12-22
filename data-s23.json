@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 21:20",
+ "updated": "2026-12-22 10:53",
  "repo": "dialog-inc/w3package_v2",
  "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
  "common": [
@@ -188,11 +188,11 @@
      "fc": 3,
      "cr": "12-03 12:48",
      "rv": {
-      "ap": [],
-      "ch": [],
-      "pd": [
+      "ap": [
        "bien"
-      ]
+      ],
+      "ch": [],
+      "pd": []
      },
      "br": null
     }
@@ -223,11 +223,11 @@
    "cop": 0,
    "unres": 0,
    "rvw": {
-    "ap": [],
-    "ch": [],
-    "pd": [
+    "ap": [
      "bien"
-    ]
+    ],
+    "ch": [],
+    "pd": []
    },
    "title": "業務エラー (ErrUsr) の HTTP ステータスを W3 本体と同じ 500 に戻す",
    "cm": true
@@ -240,18 +240,20 @@
    "base": [
     {
      "num": 14387,
-     "cf": "bad",
+     "cf": "ok",
      "st": "open",
-     "nc": 1,
-     "add": 375,
-     "del": 17,
+     "nc": 2,
+     "add": 372,
+     "del": 16,
      "fc": 11,
      "cr": "12-02 13:05",
      "rv": {
-      "ap": [],
+      "ap": [
+       "bien"
+      ],
       "ch": [],
       "pd": [
-       "bien"
+       "kanayam"
       ]
      },
      "br": null
@@ -283,10 +285,12 @@
    "cop": 1,
    "unres": 0,
    "rvw": {
-    "ap": [],
+    "ap": [
+     "bien"
+    ],
     "ch": [],
     "pd": [
-     "bien"
+     "kanayam"
     ]
    },
    "title": "共通ダイアログを閉じたときのフォーカスの移動先を画面から指定できるようにする",
@@ -300,18 +304,20 @@
    "base": [
     {
      "num": 14386,
-     "cf": "bad",
+     "cf": "ok",
      "st": "open",
-     "nc": 2,
+     "nc": 3,
      "add": 545,
      "del": 4,
      "fc": 5,
      "cr": "12-02 12:58",
      "rv": {
-      "ap": [],
+      "ap": [
+       "bien"
+      ],
       "ch": [],
       "pd": [
-       "bien"
+       "kanayam"
       ]
      },
      "br": null
@@ -341,10 +347,12 @@
    "cop": 0,
    "unres": 0,
    "rvw": {
-    "ap": [],
+    "ap": [
+     "bien"
+    ],
     "ch": [],
     "pd": [
-     "bien"
+     "kanayam"
     ]
    },
    "title": "編集画面の登録の直前に日付欄をまとめて検証できるようにする",
@@ -358,18 +366,20 @@
    "base": [
     {
      "num": 14383,
-     "cf": "bad",
+     "cf": "ok",
      "st": "open",
-     "nc": 4,
-     "add": 369,
-     "del": 756,
+     "nc": 5,
+     "add": 370,
+     "del": 743,
      "fc": 19,
      "cr": "12-02 12:37",
      "rv": {
-      "ap": [],
+      "ap": [
+       "khoa"
+      ],
       "ch": [],
       "pd": [
-       "khoa"
+       "kanayam"
       ]
      },
      "br": null
@@ -399,10 +409,12 @@
    "cop": 0,
    "unres": 0,
    "rvw": {
-    "ap": [],
+    "ap": [
+     "khoa"
+    ],
     "ch": [],
     "pd": [
-     "khoa"
+     "kanayam"
     ]
    },
    "title": "項目表示設定 3 画面のトグルスイッチとドラッグ＆ドロップ補助処理を共通化し、Shift の行選択を AngularJS に合わせる",
@@ -424,10 +436,12 @@
      "fc": 6,
      "cr": "12-01 17:28",
      "rv": {
-      "ap": [],
+      "ap": [
+       "khoa"
+      ],
       "ch": [],
       "pd": [
-       "khoa"
+       "kanayam"
       ]
      },
      "br": null
@@ -457,10 +471,12 @@
    "cop": 1,
    "unres": 0,
    "rvw": {
-    "ap": [],
+    "ap": [
+     "khoa"
+    ],
     "ch": [],
     "pd": [
-     "khoa"
+     "kanayam"
     ]
    },
    "title": "入荷_検品登録・修正の統合ユニットで、不良内容区分・不良理由区分・品質区分の選択肢を明細のユニット・荷主ごとに出す",
@@ -482,10 +498,12 @@
      "fc": 9,
      "cr": "12-01 16:55",
      "rv": {
-      "ap": [],
+      "ap": [
+       "khoa"
+      ],
       "ch": [],
       "pd": [
-       "khoa"
+       "kanayam"
       ]
      },
      "br": null
@@ -515,10 +533,12 @@
    "cop": 1,
    "unres": 0,
    "rvw": {
-    "ap": [],
+    "ap": [
+     "khoa"
+    ],
     "ch": [],
     "pd": [
-     "khoa"
+     "kanayam"
     ]
    },
    "title": "手動引当の統合ユニット用に、引当在庫の初期表示の設定取得と在庫複数選択の検索の API を追加する",
@@ -540,11 +560,11 @@
      "fc": 9,
      "cr": "12-01 16:43",
      "rv": {
-      "ap": [],
-      "ch": [],
-      "pd": [
+      "ap": [
        "bien"
-      ]
+      ],
+      "ch": [],
+      "pd": []
      },
      "br": null
     }
@@ -575,11 +595,11 @@
    "cop": 1,
    "unres": 0,
    "rvw": {
-    "ap": [],
-    "ch": [],
-    "pd": [
+    "ap": [
      "bien"
-    ]
+    ],
+    "ch": [],
+    "pd": []
    },
    "title": "IF 機能の複製・一括実行で、現在のユニットに属さない ID を処理しない",
    "cm": true
@@ -600,10 +620,12 @@
      "fc": 5,
      "cr": "12-01 16:40",
      "rv": {
-      "ap": [],
+      "ap": [
+       "bien"
+      ],
       "ch": [],
       "pd": [
-       "bien"
+       "kanayam"
       ]
      },
      "br": null
@@ -635,10 +657,12 @@
    "cop": 0,
    "unres": 0,
    "rvw": {
-    "ap": [],
+    "ap": [
+     "bien"
+    ],
     "ch": [],
     "pd": [
-     "bien"
+     "kanayam"
     ]
    },
    "title": "問番未発行確認の一覧取得 API を都度取得（ServerSync）と全件選択に対応する",
@@ -660,10 +684,12 @@
      "fc": 4,
      "cr": "12-01 16:38",
      "rv": {
-      "ap": [],
+      "ap": [
+       "khoa"
+      ],
       "ch": [],
       "pd": [
-       "khoa"
+       "kanayam"
       ]
      },
      "br": null
@@ -693,10 +719,12 @@
    "cop": 0,
    "unres": 0,
    "rvw": {
-    "ap": [],
+    "ap": [
+     "khoa"
+    ],
     "ch": [],
     "pd": [
-     "khoa"
+     "kanayam"
     ]
    },
    "title": "在庫の一覧 (/stocks・/mu/stocks) の並べ替えの最後に主キーを加える",
@@ -784,18 +812,20 @@
    "base": [
     {
      "num": 14344,
-     "cf": "bad",
+     "cf": "ok",
      "st": "open",
-     "nc": 4,
-     "add": 370,
-     "del": 15,
+     "nc": 5,
+     "add": 363,
+     "del": 10,
      "fc": 7,
      "cr": "12-01 12:49",
      "rv": {
-      "ap": [],
+      "ap": [
+       "khoa"
+      ],
       "ch": [],
       "pd": [
-       "khoa"
+       "kanayam"
       ]
      },
      "br": null
@@ -825,10 +855,12 @@
    "cop": 0,
    "unres": 0,
    "rvw": {
-    "ap": [],
+    "ap": [
+     "khoa"
+    ],
     "ch": [],
     "pd": [
-     "khoa"
+     "kanayam"
     ]
    },
    "title": "一覧のセルを行ごとの条件で色付けできる cellStyleResolver を追加",
@@ -850,11 +882,11 @@
      "fc": 4,
      "cr": "12-01 10:40",
      "rv": {
-      "ap": [],
-      "ch": [],
-      "pd": [
+      "ap": [
        "bien"
-      ]
+      ],
+      "ch": [],
+      "pd": []
      },
      "br": null
     }
@@ -885,11 +917,11 @@
    "cop": 0,
    "unres": 0,
    "rvw": {
-    "ap": [],
-    "ch": [],
-    "pd": [
+    "ap": [
      "bien"
-    ]
+    ],
+    "ch": [],
+    "pd": []
    },
    "title": "列設定・区分の選択肢の取得を中断シグナルで止められるようにする",
    "cm": true
@@ -902,18 +934,20 @@
    "base": [
     {
      "num": 14323,
-     "cf": "bad",
+     "cf": "ok",
      "st": "open",
-     "nc": 1,
-     "add": 315,
-     "del": 9,
+     "nc": 2,
+     "add": 308,
+     "del": 7,
      "fc": 4,
      "cr": "12-01 10:08",
      "rv": {
-      "ap": [],
+      "ap": [
+       "bien"
+      ],
       "ch": [],
       "pd": [
-       "bien"
+       "kanayam"
       ]
      },
      "br": null
@@ -945,10 +979,12 @@
    "cop": 0,
    "unres": 0,
    "rvw": {
-    "ap": [],
+    "ap": [
+     "bien"
+    ],
     "ch": [],
     "pd": [
-     "bien"
+     "kanayam"
     ]
    },
    "title": "タブの件数バッジを画面の操作後に取り直せるようにする",
