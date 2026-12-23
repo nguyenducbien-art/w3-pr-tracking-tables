@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 16:57",
+ "updated": "2026-12-23 16:17",
  "repo": "dialog-inc/w3package_v2",
  "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
  "common": [
@@ -78,7 +78,9 @@
        "khoa"
       ],
       "ch": [],
-      "pd": []
+      "pd": [
+       "kanayam"
+      ]
      },
      "br": null
     }
@@ -111,7 +113,9 @@
      "khoa"
     ],
     "ch": [],
-    "pd": []
+    "pd": [
+     "kanayam"
+    ]
    },
    "title": "別のタブでのユニット切替を検知して画面を読み直し、食い違った Server Action を止める",
    "cm": true
@@ -132,10 +136,12 @@
      "fc": 122,
      "cr": "12-04 14:26",
      "rv": {
-      "ap": [],
+      "ap": [
+       "khoa"
+      ],
       "ch": [],
       "pd": [
-       "khoa"
+       "kanayam"
       ]
      },
      "br": null
@@ -167,10 +173,12 @@
    "cop": 2,
    "unres": 0,
    "rvw": {
-    "ap": [],
+    "ap": [
+     "khoa"
+    ],
     "ch": [],
     "pd": [
-     "khoa"
+     "kanayam"
     ]
    },
    "title": "請求可否一括変更ダイアログを共通化し、入力待ちのローディング・通信失敗時の扱い・ラジオの表示名・見た目を直す",
@@ -196,7 +204,9 @@
        "bien"
       ],
       "ch": [],
-      "pd": []
+      "pd": [
+       "kanayam"
+      ]
      },
      "br": null
     }
@@ -231,7 +241,9 @@
      "bien"
     ],
     "ch": [],
-    "pd": []
+    "pd": [
+     "kanayam"
+    ]
    },
    "title": "業務エラー (ErrUsr) の HTTP ステータスを W3 本体と同じ 500 に戻す",
    "cm": true
@@ -890,7 +902,9 @@
        "bien"
       ],
       "ch": [],
-      "pd": []
+      "pd": [
+       "kanayam"
+      ]
      },
      "br": null
     }
@@ -925,7 +939,9 @@
      "bien"
     ],
     "ch": [],
-    "pd": []
+    "pd": [
+     "kanayam"
+    ]
    },
    "title": "列設定・区分の選択肢の取得を中断シグナルで止められるようにする",
    "cm": true
