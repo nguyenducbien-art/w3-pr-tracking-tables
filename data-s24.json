@@ -1,8 +1,9 @@
 {
- "updated": "2026-12-24 10:08",
+ "updated": "2026-12-24 12:02",
  "repo": "dialog-inc/w3package_v2",
  "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
  "common": [
+  "2464",
   "2463",
   "2462",
   "2348",
@@ -14,6 +15,43 @@
  "invalidBase": [],
  "scaffoldBranch": "mimosa/frontend/develop/scaffold (r1214 + r1130 + r1102 + r1019 + r1005 + r0921 + r0907 + r0824 + r0810)",
  "main": [
+  {
+   "ticket": "2464",
+   "dev": "bien",
+   "bien": true,
+   "sid": "",
+   "base": [
+    {
+     "num": 14888,
+     "cf": "ok",
+     "st": "open",
+     "nc": 1,
+     "add": 98,
+     "del": 38,
+     "fc": 10,
+     "cr": "12-24 11:55",
+     "rv": {
+      "ap": [],
+      "ch": [],
+      "pd": []
+     },
+     "br": null
+    }
+   ],
+   "r810": [],
+   "created": "12-24 11:55",
+   "drive": false,
+   "drvurl": "",
+   "cop": 0,
+   "unres": 0,
+   "rvw": {
+    "ap": [],
+    "ch": [],
+    "pd": []
+   },
+   "title": "ロケーションの検索・ユーザーの検索を空で検索したときの通知に欄の名前を入れる",
+   "cm": true
+  },
   {
    "ticket": "2463",
    "dev": "bien",
