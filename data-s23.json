@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 16:17",
+ "updated": "2026-12-24 10:12",
  "repo": "dialog-inc/w3package_v2",
  "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
  "common": [
@@ -580,7 +580,9 @@
        "bien"
       ],
       "ch": [],
-      "pd": []
+      "pd": [
+       "kanayam"
+      ]
      },
      "br": null
     }
@@ -615,7 +617,9 @@
      "bien"
     ],
     "ch": [],
-    "pd": []
+    "pd": [
+     "kanayam"
+    ]
    },
    "title": "IF 機能の複製・一括実行で、現在のユニットに属さない ID を処理しない",
    "cm": true

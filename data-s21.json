@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 10:55",
+ "updated": "2026-12-24 10:13",
  "repo": "dialog-inc/w3package_v2",
  "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
  "common": [
@@ -768,7 +768,9 @@
        "bien"
       ],
       "ch": [],
-      "pd": []
+      "pd": [
+       "kanayam"
+      ]
      },
      "br": null
     }
@@ -801,7 +803,9 @@
      "bien"
     ],
     "ch": [],
-    "pd": []
+    "pd": [
+     "kanayam"
+    ]
    },
    "title": "在庫変更明細の一覧の並べ替えの最後に主キーを加える",
    "cm": true
