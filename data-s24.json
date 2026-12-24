@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 15:20",
+ "updated": "2026-12-24 16:00",
  "repo": "dialog-inc/w3package_v2",
  "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
  "common": [
@@ -162,7 +162,9 @@
      "rv": {
       "ap": [],
       "ch": [],
-      "pd": []
+      "pd": [
+       "khoa"
+      ]
      },
      "br": null
     }
@@ -193,7 +195,9 @@
    "rvw": {
     "ap": [],
     "ch": [],
-    "pd": []
+    "pd": [
+     "khoa"
+    ]
    },
    "title": "ロケーションの検索・ユーザーの検索を空で検索したときの通知に欄の名前を入れる",
    "cm": true
