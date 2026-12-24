@@ -1,8 +1,9 @@
 {
- "updated": "2026-12-24 14:25",
+ "updated": "2026-12-24 14:59",
  "repo": "dialog-inc/w3package_v2",
  "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
  "common": [
+  "2473",
   "2464",
   "2463",
   "2462",
@@ -15,6 +16,117 @@
  "invalidBase": [],
  "scaffoldBranch": "mimosa/frontend/develop/scaffold (r1214 + r1130 + r1102 + r1019 + r1005 + r0921 + r0907 + r0824 + r0810)",
  "main": [
+  {
+   "ticket": "2473",
+   "dev": "bien",
+   "bien": true,
+   "sid": "",
+   "base": [
+    {
+     "num": 14907,
+     "cf": "ok",
+     "st": "open",
+     "nc": 1,
+     "add": 237,
+     "del": 26,
+     "fc": 4,
+     "cr": "12-24 14:54",
+     "rv": {
+      "ap": [],
+      "ch": [],
+      "pd": []
+     },
+     "br": null
+    }
+   ],
+   "r810": [],
+   "created": "12-24 14:54",
+   "drive": false,
+   "drvurl": "",
+   "cop": 0,
+   "unres": 0,
+   "rvw": {
+    "ap": [],
+    "ch": [],
+    "pd": []
+   },
+   "title": "帳票の発行の要求が失敗したときにダイアログへ失敗の題と理由を出す",
+   "cm": true
+  },
+  {
+   "ticket": "2475",
+   "dev": "bien",
+   "bien": true,
+   "sid": "",
+   "base": [],
+   "r810": [
+    {
+     "num": 14909,
+     "cf": "ok",
+     "st": "open",
+     "nc": 1,
+     "add": 443,
+     "del": 184,
+     "fc": 16,
+     "cr": "12-24 14:54",
+     "rv": {
+      "ap": [],
+      "ch": [],
+      "pd": []
+     },
+     "br": "1214"
+    }
+   ],
+   "created": "12-24 14:54",
+   "drive": false,
+   "drvurl": "",
+   "cop": 0,
+   "unres": 0,
+   "rvw": {
+    "ap": [],
+    "ch": [],
+    "pd": []
+   },
+   "title": "ダッシュボードのカードにロールのトップコンポーネントの並び順・名前・色を反映する",
+   "cm": false
+  },
+  {
+   "ticket": "2474",
+   "dev": "bien",
+   "bien": true,
+   "sid": "",
+   "base": [],
+   "r810": [
+    {
+     "num": 14908,
+     "cf": "ok",
+     "st": "open",
+     "nc": 1,
+     "add": 351,
+     "del": 178,
+     "fc": 9,
+     "cr": "12-24 14:54",
+     "rv": {
+      "ap": [],
+      "ch": [],
+      "pd": []
+     },
+     "br": "1214"
+    }
+   ],
+   "created": "12-24 14:54",
+   "drive": false,
+   "drvurl": "",
+   "cop": 0,
+   "unres": 0,
+   "rvw": {
+    "ap": [],
+    "ch": [],
+    "pd": []
+   },
+   "title": "在庫_明細 (screen_id=247) のバーコードラベル発行の枚数のモーダルを AngularJS 版の動きにそろえる",
+   "cm": false
+  },
   {
    "ticket": "2464",
    "dev": "bien",
