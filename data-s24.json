@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 10:57",
+ "updated": "2026-12-25 18:12",
  "repo": "dialog-inc/w3package_v2",
  "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
  "common": [
@@ -16,6 +16,43 @@
  "invalidBase": [],
  "scaffoldBranch": "mimosa/frontend/develop/scaffold (r1214 + r1130 + r1102 + r1019 + r1005 + r0921 + r0907 + r0824 + r0810)",
  "main": [
+  {
+   "ticket": "2471",
+   "dev": "bien",
+   "bien": true,
+   "sid": "",
+   "base": [],
+   "r810": [
+    {
+     "num": 14954,
+     "cf": "ok",
+     "st": "open",
+     "nc": 1,
+     "add": 696,
+     "del": 314,
+     "fc": 13,
+     "cr": "12-25 18:01",
+     "rv": {
+      "ap": [],
+      "ch": [],
+      "pd": []
+     },
+     "br": "1214"
+    }
+   ],
+   "created": "12-25 18:01",
+   "drive": true,
+   "drvurl": "https://drive.google.com/file/d/1Ve02433Xy34GtiWK3q-6DrczMkkWQnlv/view",
+   "cop": 0,
+   "unres": 0,
+   "rvw": {
+    "ap": [],
+    "ch": [],
+    "pd": []
+   },
+   "title": "出荷指示登録・修正の明細削除を登録時に確定し、最後の1行以外を削除できるようにする",
+   "cm": false
+  },
   {
    "ticket": "2280",
    "dev": "khoa",
