@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-# Build SHELL s23.html — Table A Sprint 24 (từ 14/12/2026, nhánh r20261214). data-s24.json do fetch_build_s24.py sinh.
+# Build SHELL s24.html — Table A Sprint 24 (từ 14/12/2026, nhánh r20261214). data-s24.json do fetch_build_s24.py sinh.
 # Từ Sprint 16 không còn nhánh r riêng mỗi sprint → chia theo NGÀY TẠO PR; cột "→r" gộp r0810 + r0921 + r1005.
 # Page này CHỈ PR tracking (Bảng 1 common + Bảng 2 màn/fix + bảng phụ scaffold) — không có bảng phân công
 # (Sprint 19 chưa có plan màn như s15-plan.json).
@@ -40,7 +40,7 @@ for _a, _b in [
      "'<th>Ticket</th>'+(showScreen?'<th>Screen</th>':'')+'<th>Dev</th><th>→base</th>"),
     ("Copilot chỉ đếm PR→base.')", "Copilot chỉ đếm PR→base.',false)"),
     # cột "→r" gộp r20260810 + r20260921 (nhánh sau chưa tồn tại) → không ghi cứng 1 tên nhánh
-    ("<th>→r20260810</th>", "<th>→r 1130/1214</th>"),
+    ("<th>→r20260810</th>", "<th>→r 1130/1214/1228</th>"),
     # 1 ticket may have 2 rows (common-… branch → Bảng 1, screen branch → Bảng 2) → split by row flag `cm`
     ("var commonRows=D.main.filter(function(r){return COMMON.has(r.ticket);});",
      "function isCm(r){return r.cm!=null?r.cm:COMMON.has(r.ticket);}\n  var commonRows=D.main.filter(isCm);"),
@@ -49,11 +49,11 @@ for _a, _b in [
     ("(màn migration + fix lẻ).')", "(màn migration + fix lẻ).',true)"),
     # subtitle: nói rõ luật chia theo ngày + trỏ ngược về page Sprint 15+16
     ("tạo từ <b>2026-12-14</b> vào <b>develop/base</b> / <b>r20260810</b> — chia 2 bảng",
-     "tạo từ <b>2026-12-14</b> (ngày bắt đầu Sprint 24) vào <b>develop/base</b> / <b>r20261214</b> (nhánh của Sprint 24) / <b>r20261130</b>"
-     " — chia theo NGÀY TẠO PR, PR trước 14/12 xem ở page Sprint 23. PR mới của ticket đã có ở sprint trước tự về page của sprint đó. Bên phải #PR là tag nhánh r đích."
+     "tạo từ <b>2026-12-14</b> đến hết <b>2026-12-27</b> (ngày cuối Sprint 24) vào <b>develop/base</b> / <b>r20261214</b> (nhánh của Sprint 24) / <b>r20261130</b> / <b>r20261228</b>"
+     " — chia theo NGÀY TẠO PR, PR trước 14/12 xem ở page Sprint 23, PR từ 28/12 xem ở page Sprint 25. PR mới của ticket đã có ở sprint trước tự về page của sprint đó. Bên phải #PR là tag nhánh r đích."
      " Chia 2 bảng"),
     ('<a href="index.html" style="font-family:inherit;font-size:12px">← Sprint 13</a>',
-     '<a href="s23.html" style="font-family:inherit;font-size:12px">← Sprint 23</a>'),
+     '<a href="s23.html" style="font-family:inherit;font-size:12px">← Sprint 23</a> · <a href="s25.html" style="font-family:inherit;font-size:12px">Sprint 25 →</a>'),
 ]:
     assert _a in _pr, "anchor không thấy: %s" % _a[:50]
     _pr = _pr.replace(_a, _b)
@@ -70,7 +70,7 @@ def build(inline):
 # artifact = fragment + inline JSON
 open("table-a-s24.html", "w").write(build(True))
 
-# hosted = full document, FETCH data-s24.json từ nhánh data (Sprint 24 = sprint active, cron 5p)
+# hosted = full document, FETCH data-s24.json từ nhánh data (Sprint 24 — cron 30p từ 28/12)
 doc = ('<!DOCTYPE html>\n<html lang="vi">\n<head>\n<meta charset="utf-8">\n'
        '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
        '<meta name="robots" content="noindex, nofollow">\n<title>' + TITLE + '</title>\n' + FAVICON + '\n' + css + '\n</head>\n<body>\n'

@@ -15,7 +15,8 @@ SPRINTS = [
     {"label": "Sprint 20", "href": "s20.html", "data": "data-s20.json", "rlabel": "→r0810/1005/1019"},
     {"label": "Sprint 21+22", "href": "s21.html", "data": "data-s21.json", "rlabel": "→r0810/1019/1102/1130"},   # Sprint 22 dùng lại nhánh r20261102
     {"label": "Sprint 23", "href": "s23.html", "data": "data-s23.json", "rlabel": "→r1102/1130/1214"},
-    {"label": "Sprint 24", "href": "s24.html", "data": "data-s24.json", "rlabel": "→r1130/1214"},
+    {"label": "Sprint 24", "href": "s24.html", "data": "data-s24.json", "rlabel": "→r1130/1214/1228"},
+    {"label": "Sprint 25", "href": "s25.html", "data": "data-s25.json", "rlabel": "→r1214/1228"},
 ]
 
 def _ver():
