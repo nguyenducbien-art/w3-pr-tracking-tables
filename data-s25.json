@@ -1,0 +1,79 @@
+{
+ "updated": "2026-12-28 15:35",
+ "repo": "dialog-inc/w3package_v2",
+ "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
+ "common": [],
+ "invalidBase": [],
+ "scaffoldBranch": "mimosa/frontend/develop/scaffold (r1228 + r1214 + r1130 + r1102 + r1019 + r1005 + r0921 + r0907 + r0824 + r0810)",
+ "main": [
+  {
+   "ticket": "2481",
+   "dev": "vophucson-2605",
+   "bien": false,
+   "sid": "",
+   "base": [],
+   "r810": [
+    {
+     "num": 14961,
+     "cf": "ok",
+     "st": "merged",
+     "nc": 1,
+     "add": 1,
+     "del": 0,
+     "fc": 1,
+     "cr": "12-28 09:57",
+     "rv": {
+      "ap": [],
+      "ch": [],
+      "pd": []
+     },
+     "br": "1228"
+    }
+   ],
+   "created": "12-28 09:57",
+   "drive": false,
+   "drvurl": "",
+   "cop": 0,
+   "unres": 0,
+   "rvw": {
+    "ap": [],
+    "ch": [],
+    "pd": []
+   },
+   "title": "STG のユニット852にセット品ルールマスタ取込のバッチ設定を追加 #ANGULAR_REPLCE-2481",
+   "cm": false
+  }
+ ],
+ "scaffold": [
+  {
+   "ticket": "2471",
+   "dev": "bien",
+   "bien": true,
+   "pr": {
+    "num": 14959,
+    "cf": "ok",
+    "st": "merged",
+    "nc": 1,
+    "add": 19,
+    "del": 5,
+    "fc": 1,
+    "cr": "12-28 09:36",
+    "rv": {
+     "ap": [],
+     "ch": [],
+     "pd": []
+    },
+    "up": null
+   },
+   "created": "12-28 09:36",
+   "cop": 0,
+   "unres": 0,
+   "rvw": {
+    "ap": [],
+    "ch": [],
+    "pd": []
+   },
+   "title": "出荷指示登録(230) のリファレンスに明細削除の仕様変更を反映する"
+  }
+ ]
+}
