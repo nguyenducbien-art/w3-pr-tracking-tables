@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 10:23",
+ "updated": "2026-12-28 10:33",
  "repo": "dialog-inc/w3package_v2",
  "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
  "common": [
@@ -83,7 +83,7 @@
    "drive": false,
    "drvurl": "",
    "cop": 3,
-   "unres": 2,
+   "unres": 0,
    "rvw": {
     "ap": [],
     "ch": [],
