@@ -1,14 +1,52 @@
 {
- "updated": "2026-12-29 15:02",
+ "updated": "2026-12-29 15:13",
  "repo": "dialog-inc/w3package_v2",
  "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
  "common": [
+  "2442",
   "2491",
   "2490"
  ],
  "invalidBase": [],
  "scaffoldBranch": "mimosa/frontend/develop/scaffold (r1228 + r1214 + r1130 + r1102 + r1019 + r1005 + r0921 + r0907 + r0824 + r0810)",
  "main": [
+  {
+   "ticket": "2442",
+   "dev": "bien",
+   "bien": true,
+   "sid": "",
+   "base": [
+    {
+     "num": 14991,
+     "cf": "ok",
+     "st": "open",
+     "nc": 2,
+     "add": 2669,
+     "del": 30,
+     "fc": 24,
+     "cr": "12-29 15:05",
+     "rv": {
+      "ap": [],
+      "ch": [],
+      "pd": []
+     },
+     "br": null
+    }
+   ],
+   "r810": [],
+   "created": "12-29 15:05",
+   "drive": false,
+   "drvurl": "",
+   "cop": 0,
+   "unres": 0,
+   "rvw": {
+    "ap": [],
+    "ch": [],
+    "pd": []
+   },
+   "title": "操作を続けている間は Laravel の JWT を切れる前に更新し、ログインが切れないようにする",
+   "cm": true
+  },
   {
    "ticket": "2500",
    "dev": "vophucson-2605",
