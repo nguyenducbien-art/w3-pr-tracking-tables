@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 18:06",
+ "updated": "2026-12-29 18:30",
  "repo": "dialog-inc/w3package_v2",
  "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
  "common": [
@@ -284,6 +284,36 @@
   }
  ],
  "scaffold": [
+  {
+   "ticket": "2498",
+   "dev": "khoa",
+   "bien": false,
+   "pr": {
+    "num": 15002,
+    "cf": "ok",
+    "st": "open",
+    "nc": 1,
+    "add": 16,
+    "del": 5,
+    "fc": 6,
+    "cr": "12-29 18:29",
+    "rv": {
+     "ap": [],
+     "ch": [],
+     "pd": []
+    },
+    "up": null
+   },
+   "created": "12-29 18:29",
+   "cop": 0,
+   "unres": 0,
+   "rvw": {
+    "ap": [],
+    "ch": [],
+    "pd": []
+   },
+   "title": "画面設定の歯車から開いた画面の戻り方を EDIT-NEW-08 に定める"
+  },
   {
    "ticket": "2348",
    "dev": "bien",
