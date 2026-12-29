@@ -1,13 +1,51 @@
 {
- "updated": "2026-12-29 13:12",
+ "updated": "2026-12-29 14:21",
  "repo": "dialog-inc/w3package_v2",
  "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
  "common": [
+  "2491",
   "2490"
  ],
  "invalidBase": [],
  "scaffoldBranch": "mimosa/frontend/develop/scaffold (r1228 + r1214 + r1130 + r1102 + r1019 + r1005 + r0921 + r0907 + r0824 + r0810)",
  "main": [
+  {
+   "ticket": "2491",
+   "dev": "bien",
+   "bien": true,
+   "sid": "",
+   "base": [
+    {
+     "num": 14986,
+     "cf": "ok",
+     "st": "draft",
+     "nc": 1,
+     "add": 1027,
+     "del": 1271,
+     "fc": 56,
+     "cr": "12-29 14:17",
+     "rv": {
+      "ap": [],
+      "ch": [],
+      "pd": []
+     },
+     "br": null
+    }
+   ],
+   "r810": [],
+   "created": "12-29 14:17",
+   "drive": false,
+   "drvurl": "",
+   "cop": 0,
+   "unres": 0,
+   "rvw": {
+    "ap": [],
+    "ch": [],
+    "pd": []
+   },
+   "title": "未保存の変更がある画面から、アプリ内の遷移とブラウザの戻る・進むで離れる前に確認を出す",
+   "cm": true
+  },
   {
    "ticket": "2490",
    "dev": "bien",
