@@ -1,11 +1,67 @@
 {
- "updated": "2026-12-28 15:35",
+ "updated": "2026-12-29 11:31",
  "repo": "dialog-inc/w3package_v2",
  "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
- "common": [],
+ "common": [
+  "2490"
+ ],
  "invalidBase": [],
  "scaffoldBranch": "mimosa/frontend/develop/scaffold (r1228 + r1214 + r1130 + r1102 + r1019 + r1005 + r0921 + r0907 + r0824 + r0810)",
  "main": [
+  {
+   "ticket": "2490",
+   "dev": "bien",
+   "bien": true,
+   "sid": "",
+   "base": [
+    {
+     "num": 14983,
+     "cf": "ok",
+     "st": "open",
+     "nc": 1,
+     "add": 106,
+     "del": 0,
+     "fc": 2,
+     "cr": "12-29 11:29",
+     "rv": {
+      "ap": [],
+      "ch": [],
+      "pd": []
+     },
+     "br": null
+    }
+   ],
+   "r810": [
+    {
+     "num": 14984,
+     "cf": "ok",
+     "st": "open",
+     "nc": 3,
+     "add": 391,
+     "del": 9,
+     "fc": 18,
+     "cr": "12-29 11:30",
+     "rv": {
+      "ap": [],
+      "ch": [],
+      "pd": []
+     },
+     "br": "1228"
+    }
+   ],
+   "created": "12-29 11:29",
+   "drive": false,
+   "drvurl": "",
+   "cop": 0,
+   "unres": 0,
+   "rvw": {
+    "ap": [],
+    "ch": [],
+    "pd": []
+   },
+   "title": "共通_fetchCodesByGroupCd_中断シグナルを受け取れるようにする",
+   "cm": true
+  },
   {
    "ticket": "2481",
    "dev": "vophucson-2605",
