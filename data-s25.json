@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 16:52",
+ "updated": "2026-12-29 18:06",
  "repo": "dialog-inc/w3package_v2",
  "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
  "common": [
@@ -26,9 +26,13 @@
      "fc": 24,
      "cr": "12-29 15:05",
      "rv": {
-      "ap": [],
+      "ap": [
+       "khoa"
+      ],
       "ch": [],
-      "pd": []
+      "pd": [
+       "khoa"
+      ]
      },
      "br": null
     }
@@ -57,9 +61,13 @@
    "cop": 0,
    "unres": 0,
    "rvw": {
-    "ap": [],
+    "ap": [
+     "khoa"
+    ],
     "ch": [],
-    "pd": []
+    "pd": [
+     "khoa"
+    ]
    },
    "title": "操作を続けている間は Laravel の JWT を切れる前に更新し、ログインが切れないようにする",
    "cm": true
@@ -121,7 +129,9 @@
      "fc": 57,
      "cr": "12-29 14:17",
      "rv": {
-      "ap": [],
+      "ap": [
+       "khoa"
+      ],
       "ch": [],
       "pd": []
      },
@@ -168,7 +178,9 @@
    "cop": 0,
    "unres": 0,
    "rvw": {
-    "ap": [],
+    "ap": [
+     "khoa"
+    ],
     "ch": [],
     "pd": []
    },
@@ -191,7 +203,9 @@
      "fc": 2,
      "cr": "12-29 11:29",
      "rv": {
-      "ap": [],
+      "ap": [
+       "khoa"
+      ],
       "ch": [],
       "pd": []
      },
@@ -222,7 +236,9 @@
    "cop": 0,
    "unres": 0,
    "rvw": {
-    "ap": [],
+    "ap": [
+     "khoa"
+    ],
     "ch": [],
     "pd": []
    },
