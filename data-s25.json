@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 15:23",
+ "updated": "2026-12-29 15:39",
  "repo": "dialog-inc/w3package_v2",
  "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
  "common": [
@@ -52,8 +52,8 @@
     }
    ],
    "created": "12-29 15:05",
-   "drive": false,
-   "drvurl": "",
+   "drive": true,
+   "drvurl": "https://drive.google.com/file/d/13lnsPESip5lsPyD8Izrg4y2y9_JqaqPD/view",
    "cop": 0,
    "unres": 0,
    "rvw": {
@@ -248,6 +248,36 @@
   }
  ],
  "scaffold": [
+  {
+   "ticket": "2442",
+   "dev": "bien",
+   "bien": true,
+   "pr": {
+    "num": 14993,
+    "cf": "ok",
+    "st": "open",
+    "nc": 1,
+    "add": 8,
+    "del": 2,
+    "fc": 2,
+    "cr": "12-29 15:36",
+    "rv": {
+     "ap": [],
+     "ch": [],
+     "pd": []
+    },
+    "up": null
+   },
+   "created": "12-29 15:36",
+   "cop": 0,
+   "unres": 0,
+   "rvw": {
+    "ap": [],
+    "ch": [],
+    "pd": []
+   },
+   "title": "JWT を切れる前に更新する共通の処理を規約へ反映する"
+  },
   {
    "ticket": "2491",
    "dev": "bien",
