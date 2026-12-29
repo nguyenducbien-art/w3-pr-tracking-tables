@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 14:53",
+ "updated": "2026-12-29 15:02",
  "repo": "dialog-inc/w3package_v2",
  "prUrlBase": "https://github.com/dialog-inc/w3package_v2/pull/",
  "common": [
@@ -55,7 +55,7 @@
     {
      "num": 14986,
      "cf": "ok",
-     "st": "draft",
+     "st": "open",
      "nc": 1,
      "add": 1027,
      "del": 1271,
@@ -73,7 +73,7 @@
     {
      "num": 14988,
      "cf": "ok",
-     "st": "draft",
+     "st": "open",
      "nc": 1,
      "add": 1050,
      "del": 1377,
@@ -193,6 +193,36 @@
   }
  ],
  "scaffold": [
+  {
+   "ticket": "2491",
+   "dev": "bien",
+   "bien": true,
+   "pr": {
+    "num": 14990,
+    "cf": "ok",
+    "st": "open",
+    "nc": 1,
+    "add": 81,
+    "del": 29,
+    "fc": 9,
+    "cr": "12-29 14:53",
+    "rv": {
+     "ap": [],
+     "ch": [],
+     "pd": []
+    },
+    "up": null
+   },
+   "created": "12-29 14:53",
+   "cop": 0,
+   "unres": 0,
+   "rvw": {
+    "ap": [],
+    "ch": [],
+    "pd": []
+   },
+   "title": "未保存の変更の離脱確認の共通の仕組みを規約・Skill・テンプレートへ反映する"
+  },
   {
    "ticket": "2471",
    "dev": "bien",
